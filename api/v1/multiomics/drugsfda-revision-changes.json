@@ -8,1634 +8,445 @@
     "product_number"
   ],
   "previous_revision": {
-    "source_sha256": "b5f97ad97d5ac78437dcb305808f9f8e1a6caee7983904d96f85adadbd13269f",
-    "retrieved_at": "2026-11-26T05:05:46Z"
-  },
-  "current_revision": {
     "source_sha256": "a552c8533475679fa99ed0d53723d3c9e50b5fa7a4467cbd15b9a1999f8f289b",
     "retrieved_at": "2026-11-28T04:44:27Z"
   },
+  "current_revision": {
+    "source_sha256": "fa90ce9205ac99c2cfa3c395fcb8839f6e4478c65d531da33b60956086beb549",
+    "retrieved_at": "2026-12-02T18:14:01Z"
+  },
   "counts": {
-    "previous_products": 51188,
-    "current_products": 51227,
-    "added_products": 40,
-    "removed_products": 1,
-    "changed_products": 39
+    "previous_products": 51227,
+    "current_products": 51250,
+    "added_products": 23,
+    "removed_products": 0,
+    "changed_products": 57
   },
   "added": [
     {
-      "application_type": "ANDA",
-      "application_number": "209543",
+      "application_type": "NDA",
+      "application_number": "017963",
       "product_number": "003",
-      "drug_name": "BOSUTINIB MONOHYDRATE",
-      "active_ingredient": "BOSUTINIB MONOHYDRATE",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE",
       "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 400MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212546",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212546",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "1GM;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212952",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 25MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212952",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212952",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 100MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214433",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 25MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214433",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214433",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 100MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214685",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214685",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "1GM;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214859",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "215411",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216086",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 25MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216288",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216644",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216886",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 25MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216886",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216886",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 100MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217395",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET, EXTENDED RELEASE;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217545",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217545",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "1GM;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217829",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET, EXTENDED RELEASE;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217979",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 25MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218405",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218441",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "EQ 25MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218486",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218486",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "1GM;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218621",
-      "product_number": "001",
-      "drug_name": "EPHEDRINE SULFATE",
-      "active_ingredient": "EPHEDRINE SULFATE",
-      "dosage_form": "SOLUTION;INTRAVENOUS",
-      "strength": "50MG/ML (50MG/ML)",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219041",
-      "product_number": "001",
-      "drug_name": "SUGAMMADEX SODIUM",
-      "active_ingredient": "SUGAMMADEX SODIUM",
-      "dosage_form": "SOLUTION;INTRAVENOUS",
-      "strength": "EQ 200MG BASE/2ML (EQ 100MG BASE/ML)",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219041",
-      "product_number": "002",
-      "drug_name": "SUGAMMADEX SODIUM",
-      "active_ingredient": "SUGAMMADEX SODIUM",
-      "dosage_form": "SOLUTION;INTRAVENOUS",
-      "strength": "EQ 500MG BASE/5ML (EQ 100MG BASE/ML)",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220370",
-      "product_number": "001",
-      "drug_name": "VERAPAMIL HYDROCHLORIDE",
-      "active_ingredient": "VERAPAMIL HYDROCHLORIDE",
-      "dosage_form": "TABLET, EXTENDED RELEASE;ORAL",
-      "strength": "120MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220370",
-      "product_number": "002",
-      "drug_name": "VERAPAMIL HYDROCHLORIDE",
-      "active_ingredient": "VERAPAMIL HYDROCHLORIDE",
-      "dosage_form": "TABLET, EXTENDED RELEASE;ORAL",
-      "strength": "180MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220370",
-      "product_number": "003",
-      "drug_name": "VERAPAMIL HYDROCHLORIDE",
-      "active_ingredient": "VERAPAMIL HYDROCHLORIDE",
-      "dosage_form": "TABLET, EXTENDED RELEASE;ORAL",
-      "strength": "240MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220389",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "500MG;EQ 50MG BASE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220389",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "1GM;EQ 50MG BASE",
+      "strength": "12.5MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "NDA",
-      "application_number": "220740",
-      "product_number": "001",
-      "drug_name": "BACFENSSI",
-      "active_ingredient": "DOXYCYCLINE HYCLATE",
-      "dosage_form": "EXTENEDED RELEASE PASTE",
-      "strength": "63MG",
+      "application_number": "017963",
+      "product_number": "004",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "25MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "NDA",
-      "application_number": "220905",
-      "product_number": "001",
-      "drug_name": "WELGEMDA",
-      "active_ingredient": "RIBITOL",
-      "dosage_form": "SOLUTION;ORAL",
-      "strength": "9G",
+      "application_number": "017963",
+      "product_number": "005",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "37.5MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "NDA",
-      "application_number": "221283",
-      "product_number": "001",
-      "drug_name": "EKITNA",
-      "active_ingredient": "BEZUCLASTINIB",
-      "dosage_form": "TABLET; ORAL",
+      "application_number": "017963",
+      "product_number": "006",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE",
+      "dosage_form": "TABLET;ORAL",
       "strength": "75MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "NDA",
-      "application_number": "221325",
-      "product_number": "001",
-      "drug_name": "WILSERDLY",
-      "active_ingredient": "GIREDESTRANT",
-      "dosage_form": "CAPSULE; ORAL",
-      "strength": "30MG",
+      "application_number": "214628",
+      "product_number": "004",
+      "drug_name": "NOREPINEPHRINE BITARTRATE IN 0.9% SODIUM CHLORIDE",
+      "active_ingredient": "NOREPINEPHRINE BITARTRATE",
+      "dosage_form": "SOLUTION;INTRAVENOUS",
+      "strength": "EQ 32MG BASE/250ML (EQ 128MCG BASE/ML)",
       "marketing_status": "Prescription"
-    }
-  ],
-  "removed": [
+    },
     {
       "application_type": "NDA",
-      "application_number": "022046",
+      "application_number": "216834",
+      "product_number": "004",
+      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
+      "active_ingredient": "ZILUCOPLAN SODIUM",
+      "dosage_form": "SOLUTION;SUBCUTANEOUS",
+      "strength": "EQ 16.6MG BASE/0.416ML (EQ 16.6MG BASE/0.416ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "216834",
+      "product_number": "005",
+      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
+      "active_ingredient": "ZILUCOPLAN SODIUM",
+      "dosage_form": "SOLUTION;SUBCUTANEOUS",
+      "strength": "EQ 23MG BASE/0.574ML (EQ 23MG BASE/0.574ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "216834",
+      "product_number": "006",
+      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
+      "active_ingredient": "ZILUCOPLAN SODIUM",
+      "dosage_form": "SOLUTION;SUBCUTANEOUS",
+      "strength": "EQ 32.4MG BASE/0.81ML (EQ 32.4MG BASE/0.81ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "001",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN",
+      "dosage_form": "TABLET, FOR SUSPENSION;ORAL",
+      "strength": "2.5MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
       "product_number": "002",
-      "drug_name": "BUPIVACAINE HYDROCHLORIDE",
-      "active_ingredient": "BUPIVACAINE HYDROCHLORIDE",
-      "dosage_form": "INJECTABLE; INJECTION",
-      "strength": "0.5%",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN",
+      "dosage_form": "TABLET, FOR SUSPENSION;ORAL",
+      "strength": "10MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "003",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN",
+      "dosage_form": "TABLET, FOR SUSPENSION;ORAL",
+      "strength": "15MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "004",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN",
+      "dosage_form": "TABLET, FOR SUSPENSION;ORAL",
+      "strength": "20MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217680",
+      "product_number": "001",
+      "drug_name": "SELENIOUS ACID",
+      "active_ingredient": "SELENIOUS ACID",
+      "dosage_form": "SOLUTION;INTRAVENOUS",
+      "strength": "EQ 12MCG SELENIUM/2ML (EQ 6MCG SELENIUM/ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217680",
+      "product_number": "002",
+      "drug_name": "SELENIOUS ACID",
+      "active_ingredient": "SELENIOUS ACID",
+      "dosage_form": "SOLUTION;INTRAVENOUS",
+      "strength": "EQ 60MCG SELENIUM/ML (EQ 60MCG SELENIUM/ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217680",
+      "product_number": "003",
+      "drug_name": "SELENIOUS ACID",
+      "active_ingredient": "SELENIOUS ACID",
+      "dosage_form": "SOLUTION;INTRAVENOUS",
+      "strength": "EQ 600MCG SELENIUM/10ML (EQ 60MCG SELENIUM/ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "219457",
+      "product_number": "002",
+      "drug_name": "MULTIBIC",
+      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE",
+      "dosage_form": "SOLUTION;INJECTION",
+      "strength": "0.2205GM/1000ML;1.1GM/1000ML;0.1017GM/1000ML;0.2237GM/1000ML;2.94GM/1000ML;6.136GM/1000ML (5000ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "219457",
+      "product_number": "003",
+      "drug_name": "MULTIBIC",
+      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE",
+      "dosage_form": "SOLUTION;INJECTION",
+      "strength": "0.2205GM/1000ML;1.1GM/1000ML;0.1017GM/1000ML;0.2982GM/1000ML;2.94GM/1000ML;6.136GM/1000ML (5000ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219929",
+      "product_number": "001",
+      "drug_name": "NINTEDANIB ESYLATE",
+      "active_ingredient": "NINTEDANIB ESYLATE",
+      "dosage_form": "CAPSULE;ORAL",
+      "strength": "EQ 100MG BASE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219929",
+      "product_number": "002",
+      "drug_name": "NINTEDANIB ESYLATE",
+      "active_ingredient": "NINTEDANIB ESYLATE",
+      "dosage_form": "CAPSULE;ORAL",
+      "strength": "EQ 150MG BASE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220481",
+      "product_number": "002",
+      "drug_name": "ENZALUTAMIDE",
+      "active_ingredient": "ENZALUTAMIDE",
+      "dosage_form": "TABLET",
+      "strength": "80MG",
+      "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220936",
+      "product_number": "002",
+      "drug_name": "NELKARMI",
+      "active_ingredient": "NELADALKIB",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "150MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "221197",
+      "product_number": "002",
+      "drug_name": "DAPAGLIFLOZIN",
+      "active_ingredient": "DAPAGLIFLOZIN",
+      "dosage_form": "TABLET",
+      "strength": "10MG",
+      "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "221313",
+      "product_number": "001",
+      "drug_name": "DALBAVANCIN HYDROCHLORIDE",
+      "active_ingredient": "DALBAVANCIN HYDROCHLORIDE",
+      "dosage_form": "SOLUTION;INTRAVENOUS",
+      "strength": "EQ 500MG BASE/5ML (EQ 100MG BASE/ML)",
       "marketing_status": "Prescription"
     }
   ],
+  "removed": [],
   "changed": [
     {
-      "application_number": "208186",
+      "application_number": "020148",
       "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208186",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020148",
       "changes": {
         "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
+          "before": "Prescription",
+          "after": "Discontinued"
         }
       },
       "official_submission_context": {
-        "matched_submission_count": 1,
+        "matched_submission_count": 15,
         "submissions": [
           {
             "submission_type": "ORIG",
             "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 5
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 6
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 7
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 9
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 11
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 12
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 13
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 14
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 15
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 24
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 25
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 26
           }
         ]
       }
     },
     {
-      "application_number": "208186",
+      "application_number": "020329",
       "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208186",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020329",
       "changes": {
         "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
+          "before": "Prescription",
+          "after": "Discontinued"
         }
       },
       "official_submission_context": {
-        "matched_submission_count": 1,
+        "matched_submission_count": 23,
         "submissions": [
           {
             "submission_type": "ORIG",
             "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 3
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 5
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 6
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 7
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 9
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 10
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 11
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 12
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 13
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 15
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 22
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 24
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 25
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 28
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 29
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 30
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 32
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 35
           }
         ]
       }
     },
     {
-      "application_number": "208186",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208186",
-      "changes": {
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "212338",
+      "application_number": "075327",
       "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212338",
-      "changes": {
-        "drug_name": {
-          "before": "METFORMIN HYDROCHLORIDE AND SITAGLIPTIN PHOSPHATE",
-          "after": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
-        },
-        "active_ingredient": {
-          "before": "METFORMIN HYDROCHLORIDE || SITAGLIPTIN",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET:FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "500MG;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "212338",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212338",
-      "changes": {
-        "drug_name": {
-          "before": "METFORMIN HYDROCHLORIDE AND SITAGLIPTIN PHOSPHATE",
-          "after": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
-        },
-        "active_ingredient": {
-          "before": "METFORMIN HYDROCHLORIDE || SITAGLIPTIN",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET;FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "500MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214700",
-      "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214700",
-      "changes": {
-        "dosage_form": {
-          "before": "TABLET;FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "25MG",
-          "after": "EQ 25MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214700",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214700",
-      "changes": {
-        "dosage_form": {
-          "before": "TABLET;FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214700",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214700",
-      "changes": {
-        "dosage_form": {
-          "before": "TABLET;FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214784",
-      "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214784",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=075327",
       "changes": {
         "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214784",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214784",
-      "changes": {
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214784",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214784",
-      "changes": {
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "214859",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214859",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "500MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "215411",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215411",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216057",
-      "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216057",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "25MG",
-          "after": "EQ 25MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216057",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216057",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216057",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216057",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216086",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216086",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216086",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216086",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216288",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216288",
-      "changes": {
-        "active_ingredient": {
-          "before": "METFORMIN HYDROCHLORIDE, SITAGLIPTIN",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET, COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216337",
-      "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216337",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "25MG",
-          "after": "EQ 25MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216337",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216337",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216337",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216337",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216644",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216644",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "500MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216919",
-      "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216919",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "25MG",
-          "after": "EQ 25MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216919",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216919",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "216919",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216919",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET; FILM COATED",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "217395",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217395",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN PHOSPHATE ANHYDROUS, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "217395",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217395",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN PHOSPHATE ANHYDROUS, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "500MG",
-          "after": "1GM;EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "217829",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217829",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET, EXTENDED RELEASE",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "500MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "217829",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217829",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET, EXTENDED RELEASE",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "1GM;EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "217979",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217979",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "217979",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217979",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "218405",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218405",
-      "changes": {
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "218441",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218441",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "50MG",
-          "after": "EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "218441",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218441",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN",
-          "after": "SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET;ORAL"
-        },
-        "strength": {
-          "before": "100MG",
-          "after": "EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "218971",
-      "product_number": "001",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218971",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN AND METFORMIN HCL",
-          "after": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "1000MG ER TABLET",
-          "after": "500MG;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "218971",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218971",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN AND METFORMIN HCL",
-          "after": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "EQ 100MG BASE TABLET",
-          "after": "1GM;EQ 50MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "218971",
-      "product_number": "003",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218971",
-      "changes": {
-        "drug_name": {
-          "before": "SITAGLIPTIN AND METFORMIN HCL",
-          "after": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
-        },
-        "active_ingredient": {
-          "before": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
-          "after": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-        },
-        "dosage_form": {
-          "before": "TABLET",
-          "after": "TABLET, EXTENDED RELEASE;ORAL"
-        },
-        "strength": {
-          "before": "500MG",
-          "after": "1GM;EQ 100MG BASE"
-        },
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
-          "after": "Prescription"
-        }
-      },
-      "official_submission_context": {
-        "matched_submission_count": 1,
-        "submissions": [
-          {
-            "submission_type": "ORIG",
-            "submission_number": 1
-          }
-        ]
-      }
-    },
-    {
-      "application_number": "219442",
-      "product_number": "002",
-      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219442",
-      "changes": {
-        "marketing_status": {
-          "before": "None (Tentative Approval)",
+          "before": "Discontinued",
           "after": "Prescription"
         }
       },
@@ -1647,8 +458,36 @@
             "submission_number": 1
           },
           {
-            "submission_type": "ORIG",
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
             "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 3
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "077087",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077087",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 9,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
           },
           {
             "submission_type": "SUPPL",
@@ -1657,6 +496,1446 @@
           {
             "submission_type": "SUPPL",
             "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 7
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 10
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 11
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 12
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 13
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 14
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "077087",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077087",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 9,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 7
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 10
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 11
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 12
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 13
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 14
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "077419",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077419",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 13
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 15
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 18
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "077419",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077419",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 13
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 15
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 18
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "077956",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077956",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 7,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 16
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 18
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 20
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 22
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 23
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 24
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "090988",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=090988",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "091413",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=091413",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "091413",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=091413",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "201921",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=201921",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 6,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 3
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 6
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "201921",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=201921",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 6,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 3
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 6
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "003",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "004",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "005",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "006",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "007",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "202842",
+      "product_number": "008",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202842",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "203393",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203393",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "205825",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205825",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 3,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 9
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 21
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "205825",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205825",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 3,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 9
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 21
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "205825",
+      "product_number": "003",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205825",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 3,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 9
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 21
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "205825",
+      "product_number": "004",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205825",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 3,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 9
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 21
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "208328",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208328",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 2,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "208328",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208328",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 2,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "209555",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209555",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "209555",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209555",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "210323",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210323",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 5
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 8
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "211428",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211428",
+      "changes": {
+        "marketing_status": {
+          "before": "Discontinued",
+          "after": "Prescription"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "211470",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211470",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "211470",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211470",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "213104",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213104",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 4,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 2
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 4
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "215783",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215783",
+      "changes": {
+        "drug_name": {
+          "before": "PHENYLEPHRINE HYDROCHLORIDE IN SODIUM CHLORIDE",
+          "after": "PHENYLEPHRINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        },
+        "active_ingredient": {
+          "before": "PHENYLEPHRINE HYDROCHLORIDE IN SODIUM CHLORIDE",
+          "after": "PHENYLEPHRINE HYDROCHLORIDE"
+        },
+        "dosage_form": {
+          "before": "SOLUTION; INJECTION",
+          "after": "SOLUTION;INTRAVENOUS"
+        },
+        "strength": {
+          "before": "100MG/250ML 400MCG/ML",
+          "after": "100MG/250ML (0.4MG/ML)"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "216608",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216608",
+      "changes": {
+        "marketing_status": {
+          "before": "Discontinued",
+          "after": "Prescription"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "216608",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216608",
+      "changes": {
+        "marketing_status": {
+          "before": "Discontinued",
+          "after": "Prescription"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "218617",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218617",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "218994",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218994",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "219322",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219322",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "219322",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219322",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "219322",
+      "product_number": "003",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219322",
+      "changes": {
+        "marketing_status": {
+          "before": "Prescription",
+          "after": "Discontinued"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "219457",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219457",
+      "changes": {
+        "active_ingredient": {
+          "before": "MULTIBIC",
+          "after": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
+        },
+        "dosage_form": {
+          "before": "SOLUTION",
+          "after": "SOLUTION;INJECTION"
+        },
+        "strength": {
+          "before": "N/A",
+          "after": "0.2205GM/1000ML;1.1GM/1000ML;0.1017GM/1000ML;0.1491GM/1000ML;2.94GM/1000ML;6.136GM/1000ML (5000ML)"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220414",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220414",
+      "changes": {
+        "active_ingredient": {
+          "before": "PIMICOTINIB",
+          "after": "PIMICOTINIB HYDROCHLORIDE"
+        },
+        "dosage_form": {
+          "before": "CAPSULE; ORAL",
+          "after": "CAPSULE;ORAL"
+        },
+        "strength": {
+          "before": "50MG",
+          "after": "EQ 25MG BASE"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220791",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220791",
+      "changes": {
+        "active_ingredient": {
+          "before": "GIREDESTRAN",
+          "after": "GIREDESTRANT TARTRATE"
+        },
+        "dosage_form": {
+          "before": "CAPSULE; ORAL",
+          "after": "CAPSULE;ORAL"
+        },
+        "strength": {
+          "before": "30MG",
+          "after": "EQ 30MG BASE"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220860",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220860",
+      "changes": {
+        "dosage_form": {
+          "before": "TABLET; ORAL",
+          "after": "TABLET;ORAL"
+        },
+        "strength": {
+          "before": ".05MG",
+          "after": "0.5MG"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220860",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220860",
+      "changes": {
+        "dosage_form": {
+          "before": "TABLET; ORAL",
+          "after": "TABLET;ORAL"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220860",
+      "product_number": "003",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220860",
+      "changes": {
+        "dosage_form": {
+          "before": "TABLET; ORAL",
+          "after": "TABLET;ORAL"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220936",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220936",
+      "changes": {
+        "dosage_form": {
+          "before": "TABLET; ORAL",
+          "after": "TABLET;ORAL"
+        },
+        "strength": {
+          "before": "150MG",
+          "after": "50MG"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 2,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "220996",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220996",
+      "changes": {
+        "dosage_form": {
+          "before": "INJECTION;SOLUTION",
+          "after": "SOLUTION;INTRATHECAL"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 2,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "221093",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221093",
+      "changes": {
+        "dosage_form": {
+          "before": "VIAL; MULTIDOSE",
+          "after": "SOLUTION;INTRAVENOUS"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "221093",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221093",
+      "changes": {
+        "dosage_form": {
+          "before": "VIAL; MULTIDOSE",
+          "after": "SOLUTION;INTRAVENOUS"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "221144",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144",
+      "changes": {
+        "active_ingredient": {
+          "before": "VENGLUSTAT",
+          "after": "VENGLUSTAT MALATE"
+        },
+        "dosage_form": {
+          "before": "TABLET; ORAL",
+          "after": "TABLET;ORAL"
+        },
+        "strength": {
+          "before": "6MG",
+          "after": "EQ 6MG BASE"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "221144",
+      "product_number": "002",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144",
+      "changes": {
+        "active_ingredient": {
+          "before": "VENGLUSTAT",
+          "after": "VENGLUSTAT MALATE"
+        },
+        "dosage_form": {
+          "before": "TABLET; ORAL",
+          "after": "TABLET;ORAL"
+        },
+        "strength": {
+          "before": "15MG",
+          "after": "EQ 15MG BASE"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "221251",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221251",
+      "changes": {
+        "active_ingredient": {
+          "before": "CEMDISIRAN",
+          "after": "CEMDISIRAN SODIUM"
+        },
+        "dosage_form": {
+          "before": "VIAL;SINGLE-DOSE",
+          "after": "SOLUTION;SUBCUTANEOUS"
+        },
+        "strength": {
+          "before": "189MG/ML",
+          "after": "EQ 189MG BASE/ML (EQ 189MG BASE/ML)"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "application_number": "221291",
+      "product_number": "001",
+      "application_history_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221291",
+      "changes": {
+        "dosage_form": {
+          "before": "TABLET; FILM COATED",
+          "after": "TABLET;ORAL"
+        }
+      },
+      "official_submission_context": {
+        "matched_submission_count": 1,
+        "submissions": [
+          {
+            "submission_type": "ORIG",
+            "submission_number": 1
           }
         ]
       }

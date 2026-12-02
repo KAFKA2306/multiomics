@@ -8,8 +8,8 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "a552c8533475679fa99ed0d53723d3c9e50b5fa7a4467cbd15b9a1999f8f289b",
-    "source_retrieved_at": "2026-11-28T04:44:27Z"
+    "source_sha256": "fa90ce9205ac99c2cfa3c395fcb8839f6e4478c65d531da33b60956086beb549",
+    "source_retrieved_at": "2026-12-02T18:14:01Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
@@ -20,12 +20,12 @@
     "orange_book_products": 48990,
     "orange_book_dated_products": 43117,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51227,
+    "drugsfda_nda_anda_products": 51250,
     "identity_overlap_products": 48988,
     "matched_application_type_products": 48988,
     "application_type_mismatch_products": 0,
     "orange_book_only_products": 2,
-    "drugsfda_only_products": 2239
+    "drugsfda_only_products": 2262
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -116,6 +116,34 @@
       "product_number": "001",
       "drug_name": "NORMINEST FE",
       "active_ingredient": "ETHINYL ESTRADIOL;NORETHINDRONE; FERROUS FUMARATE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "017963",
+      "product_number": "003",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "017963",
+      "product_number": "004",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "017963",
+      "product_number": "005",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "017963",
+      "product_number": "006",
+      "drug_name": "LOPRESSOR",
+      "active_ingredient": "METOPROLOL TARTRATE"
     },
     {
       "application_type": "NDA",
@@ -11696,6 +11724,13 @@
       "active_ingredient": "DOLUTEGRAVIR SODIUM"
     },
     {
+      "application_type": "NDA",
+      "application_number": "214628",
+      "product_number": "004",
+      "drug_name": "NOREPINEPHRINE BITARTRATE IN 0.9% SODIUM CHLORIDE",
+      "active_ingredient": "NOREPINEPHRINE BITARTRATE"
+    },
+    {
       "application_type": "ANDA",
       "application_number": "214685",
       "product_number": "001",
@@ -12238,8 +12273,8 @@
       "application_type": "NDA",
       "application_number": "215783",
       "product_number": "001",
-      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE IN SODIUM CHLORIDE",
-      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE IN SODIUM CHLORIDE"
+      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE",
+      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -12648,6 +12683,27 @@
       "active_ingredient": "ACALABRUTINIB"
     },
     {
+      "application_type": "NDA",
+      "application_number": "216834",
+      "product_number": "004",
+      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
+      "active_ingredient": "ZILUCOPLAN SODIUM"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "216834",
+      "product_number": "005",
+      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
+      "active_ingredient": "ZILUCOPLAN SODIUM"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "216834",
+      "product_number": "006",
+      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
+      "active_ingredient": "ZILUCOPLAN SODIUM"
+    },
+    {
       "application_type": "ANDA",
       "application_number": "216855",
       "product_number": "001",
@@ -12898,6 +12954,34 @@
       "product_number": "002",
       "drug_name": "EMPAGLIFLOZIN",
       "active_ingredient": "EMPAGLIFLOZIN"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "001",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "002",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "003",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "217062",
+      "product_number": "004",
+      "drug_name": "AUSUSVAR",
+      "active_ingredient": "RIVAROXABAN"
     },
     {
       "application_type": "NDA",
@@ -13157,6 +13241,27 @@
       "product_number": "002",
       "drug_name": "BINIMETINIB",
       "active_ingredient": "BINIMETINIB"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217680",
+      "product_number": "001",
+      "drug_name": "SELENIOUS ACID",
+      "active_ingredient": "SELENIOUS ACID"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217680",
+      "product_number": "002",
+      "drug_name": "SELENIOUS ACID",
+      "active_ingredient": "SELENIOUS ACID"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217680",
+      "product_number": "003",
+      "drug_name": "SELENIOUS ACID",
+      "active_ingredient": "SELENIOUS ACID"
     },
     {
       "application_type": "ANDA",
@@ -14430,7 +14535,21 @@
       "application_number": "219457",
       "product_number": "001",
       "drug_name": "MULTIBIC",
-      "active_ingredient": "MULTIBIC"
+      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "219457",
+      "product_number": "002",
+      "drug_name": "MULTIBIC",
+      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "219457",
+      "product_number": "003",
+      "drug_name": "MULTIBIC",
+      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -14774,6 +14893,20 @@
       "product_number": "001",
       "drug_name": "RELUGOLIX",
       "active_ingredient": "RELUGOLIX"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219929",
+      "product_number": "001",
+      "drug_name": "NINTEDANIB ESYLATE",
+      "active_ingredient": "NINTEDANIB ESYLATE"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219929",
+      "product_number": "002",
+      "drug_name": "NINTEDANIB ESYLATE",
+      "active_ingredient": "NINTEDANIB ESYLATE"
     },
     {
       "application_type": "NDA",
@@ -15263,7 +15396,7 @@
       "application_number": "220414",
       "product_number": "001",
       "drug_name": "PIMJETMI",
-      "active_ingredient": "PIMICOTINIB"
+      "active_ingredient": "PIMICOTINIB HYDROCHLORIDE"
     },
     {
       "application_type": "NDA",
@@ -15334,6 +15467,13 @@
       "product_number": "001",
       "drug_name": "CARBON DIOXIDE, USP",
       "active_ingredient": "CARBON DIOXIDE"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220481",
+      "product_number": "002",
+      "drug_name": "ENZALUTAMIDE",
+      "active_ingredient": "ENZALUTAMIDE"
     },
     {
       "application_type": "ANDA",
@@ -15515,7 +15655,7 @@
       "application_number": "220791",
       "product_number": "001",
       "drug_name": "WILSERDLY",
-      "active_ingredient": "GIREDESTRAN"
+      "active_ingredient": "GIREDESTRANT TARTRATE"
     },
     {
       "application_type": "ANDA",
@@ -15570,6 +15710,13 @@
       "application_type": "NDA",
       "application_number": "220936",
       "product_number": "001",
+      "drug_name": "NELKARMI",
+      "active_ingredient": "NELADALKIB"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220936",
+      "product_number": "002",
       "drug_name": "NELKARMI",
       "active_ingredient": "NELADALKIB"
     },
@@ -15641,21 +15788,28 @@
       "application_number": "221144",
       "product_number": "001",
       "drug_name": "INFILBRAY",
-      "active_ingredient": "VENGLUSTAT"
+      "active_ingredient": "VENGLUSTAT MALATE"
     },
     {
       "application_type": "NDA",
       "application_number": "221144",
       "product_number": "002",
       "drug_name": "INFILBRAY",
-      "active_ingredient": "VENGLUSTAT"
+      "active_ingredient": "VENGLUSTAT MALATE"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "221197",
+      "product_number": "002",
+      "drug_name": "DAPAGLIFLOZIN",
+      "active_ingredient": "DAPAGLIFLOZIN"
     },
     {
       "application_type": "NDA",
       "application_number": "221251",
       "product_number": "001",
       "drug_name": "LIVSAYIS",
-      "active_ingredient": "CEMDISIRAN"
+      "active_ingredient": "CEMDISIRAN SODIUM"
     },
     {
       "application_type": "NDA",
@@ -15677,6 +15831,13 @@
       "product_number": "001",
       "drug_name": "SUNHARBO",
       "active_ingredient": "ASUNDEXIAN"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "221313",
+      "product_number": "001",
+      "drug_name": "DALBAVANCIN HYDROCHLORIDE",
+      "active_ingredient": "DALBAVANCIN HYDROCHLORIDE"
     },
     {
       "application_type": "NDA",
