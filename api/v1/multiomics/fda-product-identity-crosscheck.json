@@ -8,8 +8,8 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "a56209d9f824d4468af662a725302a1e1f3d4f826d875f2cad1194243bd2e203",
-    "source_retrieved_at": "2026-12-05T04:22:52Z"
+    "source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
+    "source_retrieved_at": "2026-12-08T08:12:55Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
@@ -20,12 +20,12 @@
     "orange_book_products": 48990,
     "orange_book_dated_products": 43117,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51251,
+    "drugsfda_nda_anda_products": 51255,
     "identity_overlap_products": 48988,
     "matched_application_type_products": 48988,
     "application_type_mismatch_products": 0,
     "orange_book_only_products": 2,
-    "drugsfda_only_products": 2263
+    "drugsfda_only_products": 2267
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -14168,6 +14168,13 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "219159",
+      "product_number": "003",
+      "drug_name": "GLIPIZIDE",
+      "active_ingredient": "GLIPIZIDE"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "219200",
       "product_number": "001",
       "drug_name": "LUMATEPERONE",
@@ -14592,6 +14599,20 @@
       "product_number": "001",
       "drug_name": "SELENIOUS ACID",
       "active_ingredient": "SELENIOUS ACID"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219549",
+      "product_number": "001",
+      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
+      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219549",
+      "product_number": "002",
+      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
+      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -15677,6 +15698,13 @@
       "product_number": "002",
       "drug_name": "MIRABEGRON",
       "active_ingredient": "MIRABEGRON"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220813",
+      "product_number": "001",
+      "drug_name": "ARFORMOTEROL TARTRATE",
+      "active_ingredient": "ARFORMOTEROL TARTRATE"
     },
     {
       "application_type": "NDA",

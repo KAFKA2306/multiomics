@@ -6,14 +6,14 @@
     "application_number",
     "product_number"
   ],
-  "drugsfda_source_sha256": "a56209d9f824d4468af662a725302a1e1f3d4f826d875f2cad1194243bd2e203",
+  "drugsfda_source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
   "orange_book_source_sha256": "d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241",
-  "drugsfda_only_products": 2263,
+  "drugsfda_only_products": 2267,
   "marketing_status_counts": {
     "Discontinued": 223,
     "None (Tentative Approval)": 1370,
     "Over-the-counter": 12,
-    "Prescription": 658
+    "Prescription": 662
   },
   "products": [
     {
@@ -16154,6 +16154,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "219159",
+      "product_number": "003",
+      "drug_name": "GLIPIZIDE",
+      "active_ingredient": "GLIPIZIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "219200",
       "product_number": "001",
       "drug_name": "LUMATEPERONE",
@@ -16639,6 +16647,22 @@
       "drug_name": "SELENIOUS ACID",
       "active_ingredient": "SELENIOUS ACID",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219549",
+      "product_number": "001",
+      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
+      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219549",
+      "product_number": "002",
+      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
+      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -17878,6 +17902,14 @@
       "product_number": "002",
       "drug_name": "MIRABEGRON",
       "active_ingredient": "MIRABEGRON",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220813",
+      "product_number": "001",
+      "drug_name": "ARFORMOTEROL TARTRATE",
+      "active_ingredient": "ARFORMOTEROL TARTRATE",
       "marketing_status": "Prescription"
     },
     {
