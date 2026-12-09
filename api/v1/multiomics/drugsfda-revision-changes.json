@@ -8,59 +8,99 @@
     "product_number"
   ],
   "previous_revision": {
-    "source_sha256": "a56209d9f824d4468af662a725302a1e1f3d4f826d875f2cad1194243bd2e203",
-    "retrieved_at": "2026-12-05T04:22:52Z"
-  },
-  "current_revision": {
     "source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
     "retrieved_at": "2026-12-08T08:12:55Z"
   },
+  "current_revision": {
+    "source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
+    "retrieved_at": "2026-12-09T07:41:17Z"
+  },
   "counts": {
-    "previous_products": 51251,
-    "current_products": 51255,
-    "added_products": 4,
+    "previous_products": 51255,
+    "current_products": 51263,
+    "added_products": 8,
     "removed_products": 0,
     "changed_products": 0
   },
   "added": [
     {
       "application_type": "ANDA",
-      "application_number": "219159",
+      "application_number": "219225",
+      "product_number": "001",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "0.5MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "002",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "1MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
       "product_number": "003",
-      "drug_name": "GLIPIZIDE",
-      "active_ingredient": "GLIPIZIDE",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "1.5MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "004",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "2MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "005",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
       "dosage_form": "TABLET;ORAL",
       "strength": "2.5MG",
       "marketing_status": "Prescription"
     },
     {
-      "application_type": "ANDA",
-      "application_number": "219549",
+      "application_type": "NDA",
+      "application_number": "219758",
       "product_number": "001",
-      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
-      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE",
-      "dosage_form": "SOLUTION/DROPS;OPHTHALMIC",
-      "strength": "2.5%",
+      "drug_name": "VELEXBRU",
+      "active_ingredient": "TIRABRUTINIB",
+      "dosage_form": "TABLET; ORAL",
+      "strength": "80MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
-      "application_number": "219549",
-      "product_number": "002",
-      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
-      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE",
-      "dosage_form": "SOLUTION/DROPS;OPHTHALMIC",
-      "strength": "10%",
+      "application_number": "220882",
+      "product_number": "001",
+      "drug_name": "PRAZIQUANTEL",
+      "active_ingredient": "PRAZIQUANTEL",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "600MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
-      "application_number": "220813",
+      "application_number": "220995",
       "product_number": "001",
-      "drug_name": "ARFORMOTEROL TARTRATE",
-      "active_ingredient": "ARFORMOTEROL TARTRATE",
-      "dosage_form": "SOLUTION;INHALATION",
-      "strength": "EQ 0.015MG BASE/2ML",
+      "drug_name": "FIDAXOMICIN",
+      "active_ingredient": "FIDAXOMICIN",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "200MG",
       "marketing_status": "Prescription"
     }
   ],

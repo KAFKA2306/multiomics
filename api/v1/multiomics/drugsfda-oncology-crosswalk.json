@@ -3,8 +3,8 @@
   "authority": "U.S. Food and Drug Administration",
   "dataset": "Drugs@FDA Data Files",
   "source_page_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-  "source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
-  "source_retrieved_at": "2026-12-08T08:12:55Z",
+  "source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
+  "source_retrieved_at": "2026-12-09T07:41:17Z",
   "canonical_approval_path": "data/multiomics-v1.json",
   "approvals": [
     {

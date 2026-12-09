@@ -6,14 +6,14 @@
     "application_number",
     "product_number"
   ],
-  "drugsfda_source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
+  "drugsfda_source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
   "orange_book_source_sha256": "d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241",
-  "drugsfda_only_products": 2267,
+  "drugsfda_only_products": 2275,
   "marketing_status_counts": {
     "Discontinued": 223,
     "None (Tentative Approval)": 1370,
     "Over-the-counter": 12,
-    "Prescription": 662
+    "Prescription": 670
   },
   "products": [
     {
@@ -16218,6 +16218,46 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "001",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "002",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "003",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "004",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "005",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "219229",
       "product_number": "001",
       "drug_name": "LUMATEPERONE",
@@ -16903,6 +16943,14 @@
       "drug_name": "DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "DAPAGLIFLOZIN, METFORMIN HYDROCHLORIDE",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "219758",
+      "product_number": "001",
+      "drug_name": "VELEXBRU",
+      "active_ingredient": "TIRABRUTINIB",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "NDA",
@@ -17937,6 +17985,14 @@
       "marketing_status": "Prescription"
     },
     {
+      "application_type": "ANDA",
+      "application_number": "220882",
+      "product_number": "001",
+      "drug_name": "PRAZIQUANTEL",
+      "active_ingredient": "PRAZIQUANTEL",
+      "marketing_status": "Prescription"
+    },
+    {
       "application_type": "NDA",
       "application_number": "220905",
       "product_number": "001",
@@ -17982,6 +18038,14 @@
       "product_number": "001",
       "drug_name": "CALCIUM CHLORIDE 10%",
       "active_ingredient": "CALCIUM CHLORIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220995",
+      "product_number": "001",
+      "drug_name": "FIDAXOMICIN",
+      "active_ingredient": "FIDAXOMICIN",
       "marketing_status": "Prescription"
     },
     {

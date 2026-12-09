@@ -8,8 +8,8 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
-    "source_retrieved_at": "2026-12-08T08:12:55Z"
+    "source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
+    "source_retrieved_at": "2026-12-09T07:41:17Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
@@ -20,12 +20,12 @@
     "orange_book_products": 48990,
     "orange_book_dated_products": 43117,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51255,
+    "drugsfda_nda_anda_products": 51263,
     "identity_overlap_products": 48988,
     "matched_application_type_products": 48988,
     "application_type_mismatch_products": 0,
     "orange_book_only_products": 2,
-    "drugsfda_only_products": 2267
+    "drugsfda_only_products": 2275
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -14224,6 +14224,41 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "001",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "002",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "003",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "004",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219225",
+      "product_number": "005",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "219229",
       "product_number": "001",
       "drug_name": "LUMATEPERONE",
@@ -14823,6 +14858,13 @@
       "product_number": "005",
       "drug_name": "DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "DAPAGLIFLOZIN, METFORMIN HYDROCHLORIDE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "219758",
+      "product_number": "001",
+      "drug_name": "VELEXBRU",
+      "active_ingredient": "TIRABRUTINIB"
     },
     {
       "application_type": "NDA",
@@ -15728,6 +15770,13 @@
       "active_ingredient": "OVEPOREXTON"
     },
     {
+      "application_type": "ANDA",
+      "application_number": "220882",
+      "product_number": "001",
+      "drug_name": "PRAZIQUANTEL",
+      "active_ingredient": "PRAZIQUANTEL"
+    },
+    {
       "application_type": "NDA",
       "application_number": "220905",
       "product_number": "001",
@@ -15768,6 +15817,13 @@
       "product_number": "001",
       "drug_name": "CALCIUM CHLORIDE 10%",
       "active_ingredient": "CALCIUM CHLORIDE"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220995",
+      "product_number": "001",
+      "drug_name": "FIDAXOMICIN",
+      "active_ingredient": "FIDAXOMICIN"
     },
     {
       "application_type": "NDA",
