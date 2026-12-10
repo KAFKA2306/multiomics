@@ -8,99 +8,59 @@
     "product_number"
   ],
   "previous_revision": {
-    "source_sha256": "026ac9c0611b7cfbb05374cfc312197092920c7fb549bda05d16ee4b0eb2ebe7",
-    "retrieved_at": "2026-12-08T08:12:55Z"
-  },
-  "current_revision": {
     "source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
     "retrieved_at": "2026-12-09T07:41:17Z"
   },
+  "current_revision": {
+    "source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
+    "retrieved_at": "2026-12-10T11:17:40Z"
+  },
   "counts": {
-    "previous_products": 51255,
-    "current_products": 51263,
-    "added_products": 8,
+    "previous_products": 51263,
+    "current_products": 51267,
+    "added_products": 4,
     "removed_products": 0,
     "changed_products": 0
   },
   "added": [
     {
       "application_type": "ANDA",
-      "application_number": "219225",
+      "application_number": "218299",
       "product_number": "001",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "0.5MG",
+      "drug_name": "SELENIUM SULFIDE",
+      "active_ingredient": "SELENIUM SULFIDE",
+      "dosage_form": "LOTION/SHAMPOO;TOPICAL",
+      "strength": "2.5%",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
-      "application_number": "219225",
+      "application_number": "218432",
+      "product_number": "001",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "12.5MG;50MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
       "product_number": "002",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
       "dosage_form": "TABLET;ORAL",
-      "strength": "1MG",
+      "strength": "12.5MG;100MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
-      "application_number": "219225",
+      "application_number": "218432",
       "product_number": "003",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
       "dosage_form": "TABLET;ORAL",
-      "strength": "1.5MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "004",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "2MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "005",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "2.5MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "219758",
-      "product_number": "001",
-      "drug_name": "VELEXBRU",
-      "active_ingredient": "TIRABRUTINIB",
-      "dosage_form": "TABLET; ORAL",
-      "strength": "80MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220882",
-      "product_number": "001",
-      "drug_name": "PRAZIQUANTEL",
-      "active_ingredient": "PRAZIQUANTEL",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "600MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220995",
-      "product_number": "001",
-      "drug_name": "FIDAXOMICIN",
-      "active_ingredient": "FIDAXOMICIN",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "200MG",
+      "strength": "25MG;100MG",
       "marketing_status": "Prescription"
     }
   ],

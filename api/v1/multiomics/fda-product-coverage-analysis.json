@@ -6,14 +6,14 @@
     "application_number",
     "product_number"
   ],
-  "drugsfda_source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
+  "drugsfda_source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
   "orange_book_source_sha256": "d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241",
-  "drugsfda_only_products": 2275,
+  "drugsfda_only_products": 2279,
   "marketing_status_counts": {
     "Discontinued": 223,
     "None (Tentative Approval)": 1370,
     "Over-the-counter": 12,
-    "Prescription": 670
+    "Prescription": 674
   },
   "products": [
     {
@@ -15410,6 +15410,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "218299",
+      "product_number": "001",
+      "drug_name": "SELENIUM SULFIDE",
+      "active_ingredient": "SELENIUM SULFIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "218383",
       "product_number": "001",
       "drug_name": "ABACAVIR; DOLUTEGRAVIR; LAMIVUDINE",
@@ -15479,6 +15487,30 @@
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
+      "product_number": "001",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
+      "product_number": "002",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
+      "product_number": "003",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",

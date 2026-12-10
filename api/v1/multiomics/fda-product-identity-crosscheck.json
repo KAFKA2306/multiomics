@@ -8,8 +8,8 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
-    "source_retrieved_at": "2026-12-09T07:41:17Z"
+    "source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
+    "source_retrieved_at": "2026-12-10T11:17:40Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
@@ -20,12 +20,12 @@
     "orange_book_products": 48990,
     "orange_book_dated_products": 43117,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51263,
+    "drugsfda_nda_anda_products": 51267,
     "identity_overlap_products": 48988,
     "matched_application_type_products": 48988,
     "application_type_mismatch_products": 0,
     "orange_book_only_products": 2,
-    "drugsfda_only_products": 2275
+    "drugsfda_only_products": 2279
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -13517,6 +13517,13 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "218299",
+      "product_number": "001",
+      "drug_name": "SELENIUM SULFIDE",
+      "active_ingredient": "SELENIUM SULFIDE"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "218383",
       "product_number": "001",
       "drug_name": "ABACAVIR; DOLUTEGRAVIR; LAMIVUDINE",
@@ -13577,6 +13584,27 @@
       "product_number": "003",
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
+      "product_number": "001",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
+      "product_number": "002",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218432",
+      "product_number": "003",
+      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM"
     },
     {
       "application_type": "ANDA",
