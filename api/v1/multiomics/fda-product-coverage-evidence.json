@@ -2,9 +2,9 @@
   "schema_version": 2,
   "authority": "U.S. Food and Drug Administration",
   "scope": "Evidence for why Drugs@FDA NDA and ANDA products are absent from the current Orange Book product file",
-  "drugsfda_source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
-  "orange_book_source_sha256": "d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241",
-  "drugsfda_only_products": 2279,
+  "drugsfda_source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
+  "orange_book_source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+  "drugsfda_only_products": 2116,
   "fda_documented_absence": {
     "tentative_approval_products": 1370,
     "source_url": "https://www.fda.gov/media/160167/download",
@@ -255,11 +255,11 @@
       }
     ]
   },
-  "remaining_unverified_products": 887,
+  "remaining_unverified_products": 724,
   "remaining_marketing_status_counts": {
     "Discontinued": 206,
     "Over-the-counter": 8,
-    "Prescription": 673
+    "Prescription": 510
   },
   "interpretation": {
     "source_url": "https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface",

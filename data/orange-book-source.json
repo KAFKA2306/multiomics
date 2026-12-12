@@ -4,10 +4,10 @@
   "dataset": "Orange Book Data Files",
   "source_page_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files",
   "source_download_url": "https://www.fda.gov/media/76860/download?attachment=",
-  "retrieved_at": "2026-11-14T03:17:08Z",
-  "source_sha256": "d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241",
-  "raw_path": "data/raw/fda/orange-book/d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241.zip",
-  "archive_size_bytes": 1104034,
+  "retrieved_at": "2026-12-12T12:19:38Z",
+  "source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+  "raw_path": "data/raw/fda/orange-book/6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da.zip",
+  "archive_size_bytes": 1110221,
   "table_count": 3,
   "tables": [
     {
@@ -19,9 +19,9 @@
         "Exclusivity_Code",
         "Exclusivity_Date"
       ],
-      "row_count": 2462,
-      "sha256": "d55f21a5dd081058761a0ed95e11ca935760240b4b58ad6a13ebc024c7566d23",
-      "size_bytes": 79161
+      "row_count": 2480,
+      "sha256": "1346f47f1843cad89bec7f7517c361011dcbcd388564da9c0df1b15ad6a39aed",
+      "size_bytes": 79714
     },
     {
       "file_name": "patent.txt",
@@ -37,9 +37,9 @@
         "Delist_Flag",
         "Submission_Date"
       ],
-      "row_count": 22599,
-      "sha256": "ae5e64d61b4ae1ea9ea1c3a86e4ec49141bba81b1f9e3078f763a46b9c8e0352",
-      "size_bytes": 1250294
+      "row_count": 22833,
+      "sha256": "c3d8c92c232d8941e408920a1b8436fb1e3cd2c932e1ffa340f891af5882e889",
+      "size_bytes": 1263359
     },
     {
       "file_name": "products.txt",
@@ -59,9 +59,9 @@
         "Type",
         "Applicant_Full_Name"
       ],
-      "row_count": 48990,
-      "sha256": "02274827ecc0e63ae63cc0cfec9e755bcd947c144b2b7b4e66fe585db139cfa0",
-      "size_bytes": 7532408
+      "row_count": 49166,
+      "sha256": "b60a115e422b90ab934ae6c25fb519f4172d78eb47a2b363e828c4f666a3b5e2",
+      "size_bytes": 7568466
     }
   ]
 }

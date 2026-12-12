@@ -8,59 +8,109 @@
     "product_number"
   ],
   "previous_revision": {
-    "source_sha256": "6759b770f5156ed65ce76a6fe62847947fe9879389a611c0ab4c0243893c5e3a",
-    "retrieved_at": "2026-12-09T07:41:17Z"
-  },
-  "current_revision": {
     "source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
     "retrieved_at": "2026-12-10T11:17:40Z"
   },
+  "current_revision": {
+    "source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
+    "retrieved_at": "2026-12-12T12:19:38Z"
+  },
   "counts": {
-    "previous_products": 51263,
-    "current_products": 51267,
-    "added_products": 4,
+    "previous_products": 51267,
+    "current_products": 51276,
+    "added_products": 9,
     "removed_products": 0,
     "changed_products": 0
   },
   "added": [
     {
       "application_type": "ANDA",
-      "application_number": "218299",
-      "product_number": "001",
-      "drug_name": "SELENIUM SULFIDE",
-      "active_ingredient": "SELENIUM SULFIDE",
-      "dosage_form": "LOTION/SHAMPOO;TOPICAL",
-      "strength": "2.5%",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218432",
-      "product_number": "001",
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
-      "dosage_form": "TABLET;ORAL",
-      "strength": "12.5MG;50MG",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218432",
+      "application_number": "071288",
       "product_number": "002",
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
+      "drug_name": "PROPRANOLOL HYDROCHLORIDE",
+      "active_ingredient": "PROPRANOLOL HYDROCHLORIDE",
       "dosage_form": "TABLET;ORAL",
-      "strength": "12.5MG;100MG",
+      "strength": "10MG",
       "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
-      "application_number": "218432",
+      "application_number": "071288",
       "product_number": "003",
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM",
+      "drug_name": "PROPRANOLOL HYDROCHLORIDE",
+      "active_ingredient": "PROPRANOLOL HYDROCHLORIDE",
       "dosage_form": "TABLET;ORAL",
-      "strength": "25MG;100MG",
+      "strength": "20MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "071288",
+      "product_number": "004",
+      "drug_name": "PROPRANOLOL HYDROCHLORIDE",
+      "active_ingredient": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "40MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "071288",
+      "product_number": "005",
+      "drug_name": "PROPRANOLOL HYDROCHLORIDE",
+      "active_ingredient": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "60MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "071288",
+      "product_number": "006",
+      "drug_name": "PROPRANOLOL HYDROCHLORIDE",
+      "active_ingredient": "PROPRANOLOL HYDROCHLORIDE",
+      "dosage_form": "TABLET;ORAL",
+      "strength": "80MG",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "214279",
+      "product_number": "002",
+      "drug_name": "SUGAMMADEX SODIUM",
+      "active_ingredient": "SUGAMMADEX SODIUM",
+      "dosage_form": "SOLUTION;INTRAVENOUS",
+      "strength": "EQ 500MG BASE/5ML (EQ 100MG BASE/ML)",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218803",
+      "product_number": "001",
+      "drug_name": "VALGANCICLOVIR HYDROCHLORIDE",
+      "active_ingredient": "VALGANCICLOVIR HYDROCHLORIDE",
+      "dosage_form": "FOR SOLUTION;ORAL",
+      "strength": "50MG/ML",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219830",
+      "product_number": "002",
+      "drug_name": "TOFACITINIB CITRATE",
+      "active_ingredient": "TOFACITINIB CITRATE",
+      "dosage_form": "TABLET, EXTENDED RELEASE;ORAL",
+      "strength": "EQ 22MG BASE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "221259",
+      "product_number": "001",
+      "drug_name": "ARAYHU",
+      "active_ingredient": "ATOMOXETINE",
+      "dosage_form": "SOLUTION; ORAL",
+      "strength": "4MG/ML",
       "marketing_status": "Prescription"
     }
   ],

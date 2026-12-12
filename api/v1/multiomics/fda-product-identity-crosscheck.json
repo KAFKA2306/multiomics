@@ -8,24 +8,24 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
-    "source_retrieved_at": "2026-12-10T11:17:40Z"
+    "source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
+    "source_retrieved_at": "2026-12-12T12:19:38Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
-    "source_sha256": "d4dbc9d85df4fbd78c5e448f130a55b05054f529d2054a46df10735437792241",
-    "source_retrieved_at": "2026-11-14T03:17:08Z"
+    "source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+    "source_retrieved_at": "2026-12-12T12:19:38Z"
   },
   "counts": {
-    "orange_book_products": 48990,
-    "orange_book_dated_products": 43117,
+    "orange_book_products": 49166,
+    "orange_book_dated_products": 43293,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51267,
-    "identity_overlap_products": 48988,
-    "matched_application_type_products": 48988,
+    "drugsfda_nda_anda_products": 51276,
+    "identity_overlap_products": 49160,
+    "matched_application_type_products": 49160,
     "application_type_mismatch_products": 0,
-    "orange_book_only_products": 2,
-    "drugsfda_only_products": 2279
+    "orange_book_only_products": 6,
+    "drugsfda_only_products": 2116
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -44,6 +44,38 @@
       "trade_name": "EPTIFIBATIDE",
       "ingredient": "EPTIFIBATIDE",
       "approval_date": "Dec 8, 2016"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219005",
+      "product_number": "001",
+      "trade_name": "OCTREOTIDE ACETATE",
+      "ingredient": "OCTREOTIDE ACETATE",
+      "approval_date": "Dec 9, 2026"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219005",
+      "product_number": "002",
+      "trade_name": "OCTREOTIDE ACETATE",
+      "ingredient": "OCTREOTIDE ACETATE",
+      "approval_date": "Dec 9, 2026"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219005",
+      "product_number": "003",
+      "trade_name": "OCTREOTIDE ACETATE",
+      "ingredient": "OCTREOTIDE ACETATE",
+      "approval_date": "Dec 9, 2026"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220905",
+      "product_number": "002",
+      "trade_name": "WELGEMDA",
+      "ingredient": "RIBITOL",
+      "approval_date": "Nov 23, 2026"
     }
   ],
   "drugsfda_only": [
@@ -116,34 +148,6 @@
       "product_number": "001",
       "drug_name": "NORMINEST FE",
       "active_ingredient": "ETHINYL ESTRADIOL;NORETHINDRONE; FERROUS FUMARATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "017963",
-      "product_number": "003",
-      "drug_name": "LOPRESSOR",
-      "active_ingredient": "METOPROLOL TARTRATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "017963",
-      "product_number": "004",
-      "drug_name": "LOPRESSOR",
-      "active_ingredient": "METOPROLOL TARTRATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "017963",
-      "product_number": "005",
-      "drug_name": "LOPRESSOR",
-      "active_ingredient": "METOPROLOL TARTRATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "017963",
-      "product_number": "006",
-      "drug_name": "LOPRESSOR",
-      "active_ingredient": "METOPROLOL TARTRATE"
     },
     {
       "application_type": "NDA",
@@ -2706,13 +2710,6 @@
       "product_number": "001",
       "drug_name": "ZIDOVUDINE",
       "active_ingredient": "ZIDOVUDINE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "074625",
-      "product_number": "002",
-      "drug_name": "OXYBUTYNIN CHLORIDE",
-      "active_ingredient": "OXYBUTYNIN CHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -8701,27 +8698,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "208186",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208186",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208186",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "208260",
       "product_number": "001",
       "drug_name": "ARIPIPRAZOLE",
@@ -8768,27 +8744,6 @@
       "product_number": "001",
       "drug_name": "ZENAVOD",
       "active_ingredient": "DOXYCYCLINE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "208297",
-      "product_number": "001",
-      "drug_name": "PEMETREXED FOR INJECTION",
-      "active_ingredient": "PEMETREXED"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "208297",
-      "product_number": "002",
-      "drug_name": "PEMETREXED FOR INJECTION",
-      "active_ingredient": "PEMETREXED"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "208297",
-      "product_number": "003",
-      "drug_name": "PEMETREXED FOR INJECTION",
-      "active_ingredient": "PEMETREXED"
     },
     {
       "application_type": "ANDA",
@@ -8915,13 +8870,6 @@
       "product_number": "002",
       "drug_name": "TICAGRELOR",
       "active_ingredient": "TICAGRELOR"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208620",
-      "product_number": "002",
-      "drug_name": "TESTOSTERONE",
-      "active_ingredient": "TESTOSTERONE"
     },
     {
       "application_type": "NDA",
@@ -9058,41 +9006,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "208906",
-      "product_number": "001",
-      "drug_name": "TREPROSTINIL DIOLAMINE",
-      "active_ingredient": "TREPROSTINIL DIOLAMINE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208906",
-      "product_number": "002",
-      "drug_name": "TREPROSTINIL DIOLAMINE",
-      "active_ingredient": "TREPROSTINIL DIOLAMINE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208906",
-      "product_number": "003",
-      "drug_name": "TREPROSTINIL DIOLAMINE",
-      "active_ingredient": "TREPROSTINIL DIOLAMINE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208906",
-      "product_number": "004",
-      "drug_name": "TREPROSTINIL DIOLAMINE",
-      "active_ingredient": "TREPROSTINIL DIOLAMINE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "208906",
-      "product_number": "005",
-      "drug_name": "TREPROSTINIL DIOLAMINE",
-      "active_ingredient": "TREPROSTINIL DIOLAMINE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "208908",
       "product_number": "001",
       "drug_name": "EPINEPHRINE",
@@ -9226,13 +9139,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "209543",
-      "product_number": "003",
-      "drug_name": "BOSUTINIB MONOHYDRATE",
-      "active_ingredient": "BOSUTINIB MONOHYDRATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "209577",
       "product_number": "001",
       "drug_name": "BOSUTINIB",
@@ -9293,13 +9199,6 @@
       "product_number": "001",
       "drug_name": "DOLUTEGRAVIR, LAMIVUDINE, AND TENOFOVIR DISOPROXIL FUMARATE",
       "active_ingredient": "DOLUTEGRAVIR;LAMIVUDINE;TENOFOVIR DISOPROXIL FUMARATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "209693",
-      "product_number": "001",
-      "drug_name": "FERRIC CITRATE",
-      "active_ingredient": "FERRIC CITRATE"
     },
     {
       "application_type": "ANDA",
@@ -9405,6 +9304,13 @@
       "product_number": "003",
       "drug_name": "AUSTEDO",
       "active_ingredient": "DEUTETRABENAZINE"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "209899",
+      "product_number": "002",
+      "drug_name": "ZEPOSIA",
+      "active_ingredient": "OZANIMOD HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -10466,20 +10372,6 @@
     {
       "application_type": "ANDA",
       "application_number": "212338",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212338",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212338",
       "product_number": "003",
       "drug_name": "METFORMIN HYDROCHLORIDE AND SITAGLIPTIN PHOSPHATE",
       "active_ingredient": "METFORMIN HYDROCHLORIDE || SITAGLIPTIN"
@@ -10717,20 +10609,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "212546",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212546",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "212581",
       "product_number": "001",
       "drug_name": "AZELAIC ACID",
@@ -10903,27 +10781,6 @@
       "product_number": "001",
       "drug_name": "VASOPRESSIN",
       "active_ingredient": "VASOPRESSIN"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212952",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212952",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "212952",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -11641,48 +11498,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "214433",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214433",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214433",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214494",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214494",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214494",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "214494",
       "product_number": "004",
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
@@ -11724,27 +11539,6 @@
       "active_ingredient": "DOLUTEGRAVIR SODIUM"
     },
     {
-      "application_type": "NDA",
-      "application_number": "214628",
-      "product_number": "004",
-      "drug_name": "NOREPINEPHRINE BITARTRATE IN 0.9% SODIUM CHLORIDE",
-      "active_ingredient": "NOREPINEPHRINE BITARTRATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214685",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214685",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
       "application_type": "ANDA",
       "application_number": "214693",
       "product_number": "001",
@@ -11761,27 +11555,6 @@
     {
       "application_type": "ANDA",
       "application_number": "214693",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214700",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214700",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214700",
       "product_number": "003",
       "drug_name": "SITAGLIPTIN PHOSPHATE",
       "active_ingredient": "SITAGLIPTIN PHOSPHATE"
@@ -11900,27 +11673,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "214784",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214784",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214784",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "214831",
       "product_number": "002",
       "drug_name": "BRIVARACETAM",
@@ -11967,20 +11719,6 @@
       "product_number": "001",
       "drug_name": "Nitrogen, NF",
       "active_ingredient": "Nitrogen"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214859",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "214859",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -12153,20 +11891,6 @@
     {
       "application_type": "ANDA",
       "application_number": "215411",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "215411",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "215411",
       "product_number": "003",
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE"
@@ -12212,13 +11936,6 @@
       "product_number": "002",
       "drug_name": "EDARAVONE",
       "active_ingredient": "EDARAVONE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "215632",
-      "product_number": "001",
-      "drug_name": "FORMOTEROL FUMARATE",
-      "active_ingredient": "FORMOTEROL FUMARATE"
     },
     {
       "application_type": "NDA",
@@ -12268,13 +11985,6 @@
       "product_number": "006",
       "drug_name": "PALIPERIDONE PALMITATE",
       "active_ingredient": "PALIPERIDONE PALMITATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "215783",
-      "product_number": "001",
-      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE",
-      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -12397,27 +12107,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "216057",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216057",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216057",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "216064",
       "product_number": "003",
       "drug_name": "VALBENAZINE TOSYLATE",
@@ -12429,27 +12118,6 @@
       "product_number": "001",
       "drug_name": "IVACAFTOR",
       "active_ingredient": "IVACAFTOR"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216086",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216086",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216086",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -12502,27 +12170,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "216270",
-      "product_number": "001",
-      "drug_name": "ARFORMOTEROL TARTRATE",
-      "active_ingredient": "ARFORMOTEROL TARTRATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216288",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216288",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "216288",
       "product_number": "003",
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
@@ -12537,34 +12184,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "216337",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216337",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216337",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216476",
-      "product_number": "001",
-      "drug_name": "LIRAGLUTIDE",
-      "active_ingredient": "LIRAGLUTIDE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "216516",
       "product_number": "002",
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
@@ -12576,13 +12195,6 @@
       "product_number": "003",
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "METFORMIN HYDROCHLORIDE, SITAGLIPTIN"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216534",
-      "product_number": "001",
-      "drug_name": "ZOLEDRONIC ACID",
-      "active_ingredient": "ZOLEDRONIC ACID"
     },
     {
       "application_type": "NDA",
@@ -12590,20 +12202,6 @@
       "product_number": "001",
       "drug_name": "CARBON DIOXIDE, USP",
       "active_ingredient": "CARBON DIOXIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216644",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216644",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -12642,13 +12240,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "216736",
-      "product_number": "003",
-      "drug_name": "DICYCLOMINE HYDROCHLORIDE",
-      "active_ingredient": "DICYCLOMINE HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "216757",
       "product_number": "002",
       "drug_name": "MIRABEGRON",
@@ -12681,27 +12272,6 @@
       "product_number": "001",
       "drug_name": "ACALABRUTINIB",
       "active_ingredient": "ACALABRUTINIB"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "216834",
-      "product_number": "004",
-      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
-      "active_ingredient": "ZILUCOPLAN SODIUM"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "216834",
-      "product_number": "005",
-      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
-      "active_ingredient": "ZILUCOPLAN SODIUM"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "216834",
-      "product_number": "006",
-      "drug_name": "ZILBRYSQ (AUTOINJECTOR)",
-      "active_ingredient": "ZILUCOPLAN SODIUM"
     },
     {
       "application_type": "ANDA",
@@ -12740,27 +12310,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "216886",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216886",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216886",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "216914",
       "product_number": "002",
       "drug_name": "BICTEGRAVIR, EMTRICITABINE AND TENOFOVIR ALAFENAMIDE",
@@ -12793,27 +12342,6 @@
       "product_number": "006",
       "drug_name": "BICTEGRAVIR, EMTRICITABINE AND TENOFOVIR ALAFENAMIDE",
       "active_ingredient": "BICTEGRAVIR, EMTRICITABINE AND TENOFOVIR ALAFENAMIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216919",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216919",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "216919",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -12957,34 +12485,6 @@
     },
     {
       "application_type": "NDA",
-      "application_number": "217062",
-      "product_number": "001",
-      "drug_name": "AUSUSVAR",
-      "active_ingredient": "RIVAROXABAN"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "217062",
-      "product_number": "002",
-      "drug_name": "AUSUSVAR",
-      "active_ingredient": "RIVAROXABAN"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "217062",
-      "product_number": "003",
-      "drug_name": "AUSUSVAR",
-      "active_ingredient": "RIVAROXABAN"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "217062",
-      "product_number": "004",
-      "drug_name": "AUSUSVAR",
-      "active_ingredient": "RIVAROXABAN"
-    },
-    {
-      "application_type": "NDA",
       "application_number": "217070",
       "product_number": "001",
       "drug_name": "ABACAVIR; DOLUTEGRAVIR; LAMIVUDINE",
@@ -13038,27 +12538,6 @@
       "product_number": "003",
       "drug_name": "PALBOCICLIB CAPSULES",
       "active_ingredient": "PALBOCICLIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217395",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217395",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217395",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -13195,20 +12674,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "217545",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217545",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "217558",
       "product_number": "002",
       "drug_name": "SODIUM ZIRCONIUM CYCLOSILICATE",
@@ -13230,41 +12695,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "217678",
-      "product_number": "001",
-      "drug_name": "BINIMETINIB",
-      "active_ingredient": "BINIMETINIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217678",
-      "product_number": "002",
-      "drug_name": "BINIMETINIB",
-      "active_ingredient": "BINIMETINIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217680",
-      "product_number": "001",
-      "drug_name": "SELENIOUS ACID",
-      "active_ingredient": "SELENIOUS ACID"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217680",
-      "product_number": "002",
-      "drug_name": "SELENIOUS ACID",
-      "active_ingredient": "SELENIOUS ACID"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217680",
-      "product_number": "003",
-      "drug_name": "SELENIOUS ACID",
-      "active_ingredient": "SELENIOUS ACID"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "217690",
       "product_number": "002",
       "drug_name": "ELAGOLIX",
@@ -13276,27 +12706,6 @@
       "product_number": "001",
       "drug_name": "POSACONAZOLE",
       "active_ingredient": "POSACONAZOLE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217829",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217829",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217829",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -13325,69 +12734,6 @@
       "product_number": "002",
       "drug_name": "OLAPARIB",
       "active_ingredient": "OLAPARIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217979",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217979",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "217979",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218007",
-      "product_number": "001",
-      "drug_name": "AMIFAMPRIDINE PHOSPHATE",
-      "active_ingredient": "AMIFAMPRIDINE PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218029",
-      "product_number": "001",
-      "drug_name": "AMIFAMPRIDINE PHOSPHATE",
-      "active_ingredient": "AMIFAMPRIDINE PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218043",
-      "product_number": "001",
-      "drug_name": "ESOMEPRAZOLE MAGNESIUM",
-      "active_ingredient": "ESOMEPRAZOLE MAGNESIUM"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218043",
-      "product_number": "002",
-      "drug_name": "ESOMEPRAZOLE MAGNESIUM",
-      "active_ingredient": "ESOMEPRAZOLE MAGNESIUM"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218043",
-      "product_number": "003",
-      "drug_name": "ESOMEPRAZOLE MAGNESIUM",
-      "active_ingredient": "ESOMEPRAZOLE MAGNESIUM"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218043",
-      "product_number": "004",
-      "drug_name": "ESOMEPRAZOLE MAGNESIUM",
-      "active_ingredient": "ESOMEPRAZOLE MAGNESIUM"
     },
     {
       "application_type": "ANDA",
@@ -13517,13 +12863,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "218299",
-      "product_number": "001",
-      "drug_name": "SELENIUM SULFIDE",
-      "active_ingredient": "SELENIUM SULFIDE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "218383",
       "product_number": "001",
       "drug_name": "ABACAVIR; DOLUTEGRAVIR; LAMIVUDINE",
@@ -13563,20 +12902,6 @@
       "product_number": "003",
       "drug_name": "SIPONIMOD",
       "active_ingredient": "SIPONIMOD"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218405",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218405",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -13587,27 +12912,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "218432",
-      "product_number": "001",
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218432",
-      "product_number": "002",
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218432",
-      "product_number": "003",
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "active_ingredient": "HYDROCHLOROTHIAZIDE; LOSARTAN POTASSIUM"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "218437",
       "product_number": "001",
       "drug_name": "TOFACITINIB",
@@ -13619,27 +12923,6 @@
       "product_number": "002",
       "drug_name": "TOFACITINIB",
       "active_ingredient": "TOFACITINIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218441",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218441",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218441",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN PHOSPHATE",
-      "active_ingredient": "SITAGLIPTIN PHOSPHATE"
     },
     {
       "application_type": "ANDA",
@@ -13668,27 +12951,6 @@
       "product_number": "004",
       "drug_name": "EMPAGLIFLOZIN; METFORMIN HYDROCHLORIDE",
       "active_ingredient": "EMPAGLIFLOZIN;METFORMIN HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218486",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218486",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218511",
-      "product_number": "001",
-      "drug_name": "ESOMEPRAZOLE MAGNESIUM",
-      "active_ingredient": "ESOMEPRAZOLE MAGNESIUM"
     },
     {
       "application_type": "ANDA",
@@ -13734,13 +12996,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "218562",
-      "product_number": "001",
-      "drug_name": "TRETINOIN",
-      "active_ingredient": "TRETINOIN"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "218575",
       "product_number": "002",
       "drug_name": "ELVITEGRAVIR, COBICISTAT, EMTRICITABINE AND TENOFOVIR ALAFENAMIDE",
@@ -13780,13 +13035,6 @@
       "product_number": "001",
       "drug_name": "ERDAFITINIB",
       "active_ingredient": "ERDAFITINIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218621",
-      "product_number": "001",
-      "drug_name": "EPHEDRINE SULFATE",
-      "active_ingredient": "EPHEDRINE SULFATE"
     },
     {
       "application_type": "NDA",
@@ -13994,27 +13242,6 @@
     {
       "application_type": "ANDA",
       "application_number": "218971",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218971",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218971",
-      "product_number": "003",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "218971",
       "product_number": "004",
       "drug_name": "SITAGLIPTIN AND METFORMIN HCL",
       "active_ingredient": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE"
@@ -14025,20 +13252,6 @@
       "product_number": "005",
       "drug_name": "SITAGLIPTIN AND METFORMIN HCL",
       "active_ingredient": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219041",
-      "product_number": "001",
-      "drug_name": "SUGAMMADEX SODIUM",
-      "active_ingredient": "SUGAMMADEX SODIUM"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219041",
-      "product_number": "002",
-      "drug_name": "SUGAMMADEX SODIUM",
-      "active_ingredient": "SUGAMMADEX SODIUM"
     },
     {
       "application_type": "ANDA",
@@ -14196,13 +13409,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "219159",
-      "product_number": "003",
-      "drug_name": "GLIPIZIDE",
-      "active_ingredient": "GLIPIZIDE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "219200",
       "product_number": "001",
       "drug_name": "LUMATEPERONE",
@@ -14249,41 +13455,6 @@
       "product_number": "002",
       "drug_name": "UBROGEPANT",
       "active_ingredient": "UBROGEPANT"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "001",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "002",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "003",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "004",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219225",
-      "product_number": "005",
-      "drug_name": "RIOCIGUAT",
-      "active_ingredient": "RIOCIGUAT"
     },
     {
       "application_type": "ANDA",
@@ -14581,13 +13752,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "219442",
-      "product_number": "002",
-      "drug_name": "TOFACITINIB CITRATE",
-      "active_ingredient": "TOFACITINIB CITRATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "219450",
       "product_number": "002",
       "drug_name": "OZANIMOD",
@@ -14599,27 +13763,6 @@
       "product_number": "003",
       "drug_name": "OZANIMOD",
       "active_ingredient": "OZANIMOD"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "219457",
-      "product_number": "001",
-      "drug_name": "MULTIBIC",
-      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "219457",
-      "product_number": "002",
-      "drug_name": "MULTIBIC",
-      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "219457",
-      "product_number": "003",
-      "drug_name": "MULTIBIC",
-      "active_ingredient": "CALCIUM CHLORIDE; DEXTROSE; MAGNESIUM CHLORIDE; POTASSIUM CHLORIDE; SODIUM BICARBONATE; SODIUM CHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -14662,20 +13805,6 @@
       "product_number": "001",
       "drug_name": "SELENIOUS ACID",
       "active_ingredient": "SELENIOUS ACID"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219549",
-      "product_number": "001",
-      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
-      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219549",
-      "product_number": "002",
-      "drug_name": "PHENYLEPHRINE HYDROCHLORIDE",
-      "active_ingredient": "PHENYLEPHRINE HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -14993,20 +14122,6 @@
       "active_ingredient": "RELUGOLIX"
     },
     {
-      "application_type": "ANDA",
-      "application_number": "219929",
-      "product_number": "001",
-      "drug_name": "NINTEDANIB ESYLATE",
-      "active_ingredient": "NINTEDANIB ESYLATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219929",
-      "product_number": "002",
-      "drug_name": "NINTEDANIB ESYLATE",
-      "active_ingredient": "NINTEDANIB ESYLATE"
-    },
-    {
       "application_type": "NDA",
       "application_number": "219943",
       "product_number": "003",
@@ -15302,20 +14417,6 @@
     },
     {
       "application_type": "ANDA",
-      "application_number": "220279",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220279",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
       "application_number": "220284",
       "product_number": "002",
       "drug_name": "AMPHETAMINE",
@@ -15383,27 +14484,6 @@
       "product_number": "003",
       "drug_name": "VILOXAZINE HYDROCHLORIDE",
       "active_ingredient": "VILOXAZINE HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220370",
-      "product_number": "001",
-      "drug_name": "VERAPAMIL HYDROCHLORIDE",
-      "active_ingredient": "VERAPAMIL HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220370",
-      "product_number": "002",
-      "drug_name": "VERAPAMIL HYDROCHLORIDE",
-      "active_ingredient": "VERAPAMIL HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220370",
-      "product_number": "003",
-      "drug_name": "VERAPAMIL HYDROCHLORIDE",
-      "active_ingredient": "VERAPAMIL HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",
@@ -15474,27 +14554,6 @@
       "product_number": "002",
       "drug_name": "TIVOZANIB",
       "active_ingredient": "TIVOZANIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220389",
-      "product_number": "001",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220389",
-      "product_number": "002",
-      "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
-      "active_ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220414",
-      "product_number": "001",
-      "drug_name": "PIMJETMI",
-      "active_ingredient": "PIMICOTINIB HYDROCHLORIDE"
     },
     {
       "application_type": "NDA",
@@ -15736,129 +14795,10 @@
     },
     {
       "application_type": "NDA",
-      "application_number": "220740",
-      "product_number": "001",
-      "drug_name": "BACFENSSI",
-      "active_ingredient": "DOXYCYCLINE HYCLATE"
-    },
-    {
-      "application_type": "NDA",
       "application_number": "220758",
       "product_number": "001",
       "drug_name": "EMPAGLIFLOZIN",
       "active_ingredient": "EMPAGLIFLOZIN"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220791",
-      "product_number": "001",
-      "drug_name": "WILSERDLY",
-      "active_ingredient": "GIREDESTRANT TARTRATE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220792",
-      "product_number": "001",
-      "drug_name": "MIRABEGRON",
-      "active_ingredient": "MIRABEGRON"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220792",
-      "product_number": "002",
-      "drug_name": "MIRABEGRON",
-      "active_ingredient": "MIRABEGRON"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220813",
-      "product_number": "001",
-      "drug_name": "ARFORMOTEROL TARTRATE",
-      "active_ingredient": "ARFORMOTEROL TARTRATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220860",
-      "product_number": "001",
-      "drug_name": "ORZEYFUL",
-      "active_ingredient": "OVEPOREXTON"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220860",
-      "product_number": "002",
-      "drug_name": "ORZEYFUL",
-      "active_ingredient": "OVEPOREXTON"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220860",
-      "product_number": "003",
-      "drug_name": "ORZEYFUL",
-      "active_ingredient": "OVEPOREXTON"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220882",
-      "product_number": "001",
-      "drug_name": "PRAZIQUANTEL",
-      "active_ingredient": "PRAZIQUANTEL"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220905",
-      "product_number": "001",
-      "drug_name": "WELGEMDA",
-      "active_ingredient": "RIBITOL"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220920",
-      "product_number": "001",
-      "drug_name": "TRIMETHOPRIM",
-      "active_ingredient": "TRIMETHOPRIM"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220936",
-      "product_number": "001",
-      "drug_name": "NELKARMI",
-      "active_ingredient": "NELADALKIB"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220936",
-      "product_number": "002",
-      "drug_name": "NELKARMI",
-      "active_ingredient": "NELADALKIB"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220976",
-      "product_number": "001",
-      "drug_name": "THIAMINE HYDROCHLORIDE",
-      "active_ingredient": "THIAMINE HYDROCHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220985",
-      "product_number": "001",
-      "drug_name": "CALCIUM CHLORIDE 10%",
-      "active_ingredient": "CALCIUM CHLORIDE"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "220995",
-      "product_number": "001",
-      "drug_name": "FIDAXOMICIN",
-      "active_ingredient": "FIDAXOMICIN"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220996",
-      "product_number": "001",
-      "drug_name": "LEMBAZ",
-      "active_ingredient": "ADRABETADEX"
     },
     {
       "application_type": "NDA",
@@ -15889,34 +14829,6 @@
       "active_ingredient": "EDARAVONE"
     },
     {
-      "application_type": "NDA",
-      "application_number": "221093",
-      "product_number": "001",
-      "drug_name": "OXDERYS",
-      "active_ingredient": "DOXORUBICIN HYDROCHLORIDE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "221093",
-      "product_number": "002",
-      "drug_name": "OXDERYS",
-      "active_ingredient": "DOXORUBICIN HYDROCHLORIDE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "221144",
-      "product_number": "001",
-      "drug_name": "INFILBRAY",
-      "active_ingredient": "VENGLUSTAT MALATE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "221144",
-      "product_number": "002",
-      "drug_name": "INFILBRAY",
-      "active_ingredient": "VENGLUSTAT MALATE"
-    },
-    {
       "application_type": "ANDA",
       "application_number": "221197",
       "product_number": "002",
@@ -15925,17 +14837,10 @@
     },
     {
       "application_type": "NDA",
-      "application_number": "221251",
+      "application_number": "221259",
       "product_number": "001",
-      "drug_name": "LIVSAYIS",
-      "active_ingredient": "CEMDISIRAN SODIUM"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "221283",
-      "product_number": "001",
-      "drug_name": "EKITNA",
-      "active_ingredient": "BEZUCLASTINIB"
+      "drug_name": "ARAYHU",
+      "active_ingredient": "ATOMOXETINE"
     },
     {
       "application_type": "NDA",
@@ -15943,20 +14848,6 @@
       "product_number": "001",
       "drug_name": "AIR",
       "active_ingredient": "AIR"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "221291",
-      "product_number": "001",
-      "drug_name": "SUNHARBO",
-      "active_ingredient": "ASUNDEXIAN"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "221313",
-      "product_number": "001",
-      "drug_name": "DALBAVANCIN HYDROCHLORIDE",
-      "active_ingredient": "DALBAVANCIN HYDROCHLORIDE"
     },
     {
       "application_type": "NDA",

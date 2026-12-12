@@ -4,10 +4,10 @@
   "dataset": "Drugs@FDA Data Files",
   "source_page_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
   "source_download_url": "https://www.fda.gov/media/89850/download?attachment=",
-  "retrieved_at": "2026-12-10T11:17:40Z",
-  "source_sha256": "f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea",
-  "raw_path": "data/raw/fda/drugsatfda/f5b7ea2116603cc48f8ecb43cf9aa535033437787f637000c3ae6859e388d3ea.zip",
-  "archive_size_bytes": 6129977,
+  "retrieved_at": "2026-12-12T12:19:38Z",
+  "source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
+  "raw_path": "data/raw/fda/drugsatfda/1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad.zip",
+  "archive_size_bytes": 6131563,
   "table_count": 12,
   "tables": [
     {
@@ -34,9 +34,9 @@
         "ApplicationDocsURL",
         "ApplicationDocsDate"
       ],
-      "row_count": 81748,
-      "sha256": "9f56fd93eeb2919fd9ea7f2909f58f5c1d346e1230ec828b24ff63343e9065a5",
-      "size_bytes": 11203042
+      "row_count": 81780,
+      "sha256": "de9aa0fa5fd9a8b53c3a856162aaa5b56148ef078da10f2011019f31b356fb62",
+      "size_bytes": 11207368
     },
     {
       "file_name": "Applications.txt",
@@ -46,9 +46,9 @@
         "ApplPublicNotes",
         "SponsorName"
       ],
-      "row_count": 29512,
-      "sha256": "2bcc2add137821bfcefee7cc3e60ff650c62c5be0118c4063a543502a368b839",
-      "size_bytes": 784385
+      "row_count": 29517,
+      "sha256": "b22a2b294945e4791afdd8953e567ae5f5f6b19c1f06a0072de266368aa421ee",
+      "size_bytes": 784535
     },
     {
       "file_name": "ApplicationsDocsType_Lookup.txt",
@@ -69,9 +69,9 @@
         "SubmissionNo",
         "ActionTypes_LookupID"
       ],
-      "row_count": 210795,
-      "sha256": "d819f4d34e659cae76a979771c49feb291731de7dad1dd72c866ec323a853e00",
-      "size_bytes": 6969785
+      "row_count": 210818,
+      "sha256": "2fb3db7e8cfe2685f38f0252680db227e8370e05470b31191e695ad5ce7e57d5",
+      "size_bytes": 6970578
     },
     {
       "file_name": "MarketingStatus.txt",
@@ -80,9 +80,9 @@
         "ApplNo",
         "ProductNo"
       ],
-      "row_count": 52715,
-      "sha256": "12ecb431129d91eea7ec7009b690b8fa3b7605853a63f18b232499d7bb191dc0",
-      "size_bytes": 738046
+      "row_count": 52727,
+      "sha256": "c3dc7f2c9c00c86c7c9e9febb942a07e6465cdda5b905008f7c3ac5bcbc2dbc1",
+      "size_bytes": 738214
     },
     {
       "file_name": "MarketingStatus_Lookup.txt",
@@ -106,9 +106,9 @@
         "ActiveIngredient",
         "ReferenceStandard"
       ],
-      "row_count": 52126,
-      "sha256": "6b4250de576875a1129b439253d5e54ee55eef957fbbf7c88b4d0f14752b0308",
-      "size_bytes": 4679277
+      "row_count": 52138,
+      "sha256": "1c6c09f51b3c3745bf04fb001623d9a95e58fb52800afc84ec6085b53f0fa5e5",
+      "size_bytes": 4680297
     },
     {
       "file_name": "SubmissionClass_Lookup.txt",
@@ -130,9 +130,9 @@
         "SubmissionPropertyTypeCode",
         "SubmissionPropertyTypeID"
       ],
-      "row_count": 323673,
-      "sha256": "4016a681c8b0b2af0ab2adeb69228609c9269ec1bd779a2536233a75abc6881c",
-      "size_bytes": 9403884
+      "row_count": 323734,
+      "sha256": "57f447eeddd1daa8f59757c9a4a26f0abb6ddc6577295083c7904cfcaa3bd34c",
+      "size_bytes": 9405661
     },
     {
       "file_name": "Submissions.txt",
@@ -146,9 +146,9 @@
         "SubmissionsPublicNotes",
         "ReviewPriority"
       ],
-      "row_count": 194789,
-      "sha256": "fcf74e1af4c7b17bba7f5b6e2f45545c74156cf97c23f5dd106d032d3a28c7f8",
-      "size_bytes": 9400480
+      "row_count": 194805,
+      "sha256": "20b62a95713e1f80cef20c0803210fc5cb496076bf3e13ca49abfe0e54f36bbb",
+      "size_bytes": 9401295
     },
     {
       "file_name": "TE.txt",
@@ -158,9 +158,9 @@
         "MarketingStatusID",
         "TECode"
       ],
-      "row_count": 27003,
-      "sha256": "a2a5490507662f3534392a8ae6b54c4f32e3076f963d8ceeb56adb5d97956678",
-      "size_bytes": 460989
+      "row_count": 27011,
+      "sha256": "ccd5a26fd1fd1228a87b10df98e9bbaa9812bfe59faffe4c7abb6fe8831ff9b3",
+      "size_bytes": 461125
     }
   ]
 }
