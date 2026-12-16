@@ -8,8 +8,8 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
-    "source_retrieved_at": "2026-12-12T12:19:38Z"
+    "source_sha256": "8af414498fb3b6c9021aaf839c36d6c7f993d133198bd65e35577529cb655546",
+    "source_retrieved_at": "2026-12-16T10:12:33Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
@@ -20,12 +20,12 @@
     "orange_book_products": 49166,
     "orange_book_dated_products": 43293,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51276,
-    "identity_overlap_products": 49160,
-    "matched_application_type_products": 49160,
+    "drugsfda_nda_anda_products": 51279,
+    "identity_overlap_products": 49164,
+    "matched_application_type_products": 49164,
     "application_type_mismatch_products": 0,
-    "orange_book_only_products": 6,
-    "drugsfda_only_products": 2116
+    "orange_book_only_products": 2,
+    "drugsfda_only_products": 2115
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -44,38 +44,6 @@
       "trade_name": "EPTIFIBATIDE",
       "ingredient": "EPTIFIBATIDE",
       "approval_date": "Dec 8, 2016"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219005",
-      "product_number": "001",
-      "trade_name": "OCTREOTIDE ACETATE",
-      "ingredient": "OCTREOTIDE ACETATE",
-      "approval_date": "Dec 9, 2026"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219005",
-      "product_number": "002",
-      "trade_name": "OCTREOTIDE ACETATE",
-      "ingredient": "OCTREOTIDE ACETATE",
-      "approval_date": "Dec 9, 2026"
-    },
-    {
-      "application_type": "ANDA",
-      "application_number": "219005",
-      "product_number": "003",
-      "trade_name": "OCTREOTIDE ACETATE",
-      "ingredient": "OCTREOTIDE ACETATE",
-      "approval_date": "Dec 9, 2026"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "220905",
-      "product_number": "002",
-      "trade_name": "WELGEMDA",
-      "ingredient": "RIBITOL",
-      "approval_date": "Nov 23, 2026"
     }
   ],
   "drugsfda_only": [
@@ -9304,13 +9272,6 @@
       "product_number": "003",
       "drug_name": "AUSTEDO",
       "active_ingredient": "DEUTETRABENAZINE"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "209899",
-      "product_number": "002",
-      "drug_name": "ZEPOSIA",
-      "active_ingredient": "OZANIMOD HYDROCHLORIDE"
     },
     {
       "application_type": "ANDA",

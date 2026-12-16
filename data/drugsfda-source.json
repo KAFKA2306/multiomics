@@ -4,10 +4,10 @@
   "dataset": "Drugs@FDA Data Files",
   "source_page_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
   "source_download_url": "https://www.fda.gov/media/89850/download?attachment=",
-  "retrieved_at": "2026-12-12T12:19:38Z",
-  "source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
-  "raw_path": "data/raw/fda/drugsatfda/1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad.zip",
-  "archive_size_bytes": 6131563,
+  "retrieved_at": "2026-12-16T10:12:33Z",
+  "source_sha256": "8af414498fb3b6c9021aaf839c36d6c7f993d133198bd65e35577529cb655546",
+  "raw_path": "data/raw/fda/drugsatfda/8af414498fb3b6c9021aaf839c36d6c7f993d133198bd65e35577529cb655546.zip",
+  "archive_size_bytes": 6131680,
   "table_count": 12,
   "tables": [
     {
@@ -34,9 +34,9 @@
         "ApplicationDocsURL",
         "ApplicationDocsDate"
       ],
-      "row_count": 81780,
-      "sha256": "de9aa0fa5fd9a8b53c3a856162aaa5b56148ef078da10f2011019f31b356fb62",
-      "size_bytes": 11207368
+      "row_count": 81797,
+      "sha256": "94ecfe411452233b205f829c974eb59c5f1f7667ae560647fef96be0347349ab",
+      "size_bytes": 11209736
     },
     {
       "file_name": "Applications.txt",
@@ -46,9 +46,9 @@
         "ApplPublicNotes",
         "SponsorName"
       ],
-      "row_count": 29517,
-      "sha256": "b22a2b294945e4791afdd8953e567ae5f5f6b19c1f06a0072de266368aa421ee",
-      "size_bytes": 784535
+      "row_count": 29518,
+      "sha256": "e3bbfdd563f0481120a3257c9ab485ef6f5e95333e078c31b91df4e5f813280c",
+      "size_bytes": 784399
     },
     {
       "file_name": "ApplicationsDocsType_Lookup.txt",
@@ -69,9 +69,9 @@
         "SubmissionNo",
         "ActionTypes_LookupID"
       ],
-      "row_count": 210818,
-      "sha256": "2fb3db7e8cfe2685f38f0252680db227e8370e05470b31191e695ad5ce7e57d5",
-      "size_bytes": 6970578
+      "row_count": 210832,
+      "sha256": "36b1fcab02fdb4ed6b618b40d1e97812dfbc80bef34c645fe5135708acd8088c",
+      "size_bytes": 6971061
     },
     {
       "file_name": "MarketingStatus.txt",
@@ -80,9 +80,9 @@
         "ApplNo",
         "ProductNo"
       ],
-      "row_count": 52727,
-      "sha256": "c3dc7f2c9c00c86c7c9e9febb942a07e6465cdda5b905008f7c3ac5bcbc2dbc1",
-      "size_bytes": 738214
+      "row_count": 52730,
+      "sha256": "2855be9452e1373375f53ea95120a5c6ec218f99f2c579b26aa9ae5909d23890",
+      "size_bytes": 738256
     },
     {
       "file_name": "MarketingStatus_Lookup.txt",
@@ -106,9 +106,9 @@
         "ActiveIngredient",
         "ReferenceStandard"
       ],
-      "row_count": 52138,
-      "sha256": "1c6c09f51b3c3745bf04fb001623d9a95e58fb52800afc84ec6085b53f0fa5e5",
-      "size_bytes": 4680297
+      "row_count": 52141,
+      "sha256": "783f9608af7c91f87a1c373cb12975587b477e8afc2b1c694e8f5357d6dd63fb",
+      "size_bytes": 4684153
     },
     {
       "file_name": "SubmissionClass_Lookup.txt",
@@ -131,7 +131,7 @@
         "SubmissionPropertyTypeID"
       ],
       "row_count": 323734,
-      "sha256": "57f447eeddd1daa8f59757c9a4a26f0abb6ddc6577295083c7904cfcaa3bd34c",
+      "sha256": "c99685f307e6beb5c746a5d5ea1236675fa72ca2c86d061c5f8d8a20f11cd670",
       "size_bytes": 9405661
     },
     {
@@ -146,9 +146,9 @@
         "SubmissionsPublicNotes",
         "ReviewPriority"
       ],
-      "row_count": 194805,
-      "sha256": "20b62a95713e1f80cef20c0803210fc5cb496076bf3e13ca49abfe0e54f36bbb",
-      "size_bytes": 9401295
+      "row_count": 194819,
+      "sha256": "b30c12e7c4a46f7d207d69425e07532be09fcd2723fbdffdc61cc458148ebf6e",
+      "size_bytes": 9401997
     },
     {
       "file_name": "TE.txt",
@@ -158,9 +158,9 @@
         "MarketingStatusID",
         "TECode"
       ],
-      "row_count": 27011,
-      "sha256": "ccd5a26fd1fd1228a87b10df98e9bbaa9812bfe59faffe4c7abb6fe8831ff9b3",
-      "size_bytes": 461125
+      "row_count": 27014,
+      "sha256": "c591c0ad2dfd9abead80622c0597fe473ee78e6e6a1f644daba8339a15fb7da2",
+      "size_bytes": 461176
     }
   ]
 }

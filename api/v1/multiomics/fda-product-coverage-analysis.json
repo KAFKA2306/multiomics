@@ -6,14 +6,14 @@
     "application_number",
     "product_number"
   ],
-  "drugsfda_source_sha256": "1a21a97dd442d4172cf8225f3a34af42d7eff7cb86564dac9ed65043d93432ad",
+  "drugsfda_source_sha256": "8af414498fb3b6c9021aaf839c36d6c7f993d133198bd65e35577529cb655546",
   "orange_book_source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
-  "drugsfda_only_products": 2116,
+  "drugsfda_only_products": 2115,
   "marketing_status_counts": {
     "Discontinued": 223,
     "None (Tentative Approval)": 1370,
     "Over-the-counter": 12,
-    "Prescription": 511
+    "Prescription": 510
   },
   "products": [
     {
@@ -10558,14 +10558,6 @@
       "product_number": "003",
       "drug_name": "AUSTEDO",
       "active_ingredient": "DEUTETRABENAZINE",
-      "marketing_status": "Prescription"
-    },
-    {
-      "application_type": "NDA",
-      "application_number": "209899",
-      "product_number": "002",
-      "drug_name": "ZEPOSIA",
-      "active_ingredient": "OZANIMOD HYDROCHLORIDE",
       "marketing_status": "Prescription"
     },
     {
