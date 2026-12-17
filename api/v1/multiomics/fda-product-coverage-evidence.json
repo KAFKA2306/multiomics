@@ -2,7 +2,7 @@
   "schema_version": 2,
   "authority": "U.S. Food and Drug Administration",
   "scope": "Evidence for why Drugs@FDA NDA and ANDA products are absent from the current Orange Book product file",
-  "drugsfda_source_sha256": "8af414498fb3b6c9021aaf839c36d6c7f993d133198bd65e35577529cb655546",
+  "drugsfda_source_sha256": "cdc915113b731321968ac064e3fef7e50423619ea8144edca200a00cdac85267",
   "orange_book_source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
   "drugsfda_only_products": 2115,
   "fda_documented_absence": {
