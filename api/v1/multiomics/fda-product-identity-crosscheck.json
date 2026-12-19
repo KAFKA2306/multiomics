@@ -8,8 +8,8 @@
   ],
   "drugsfda": {
     "dataset": "Drugs@FDA Data Files",
-    "source_sha256": "cdc915113b731321968ac064e3fef7e50423619ea8144edca200a00cdac85267",
-    "source_retrieved_at": "2026-12-17T03:15:52Z"
+    "source_sha256": "1efb16cc214d5b0093f2e2ce1d55094523cb78fcd64e270d637489aed87a5db7",
+    "source_retrieved_at": "2026-12-19T02:13:05Z"
   },
   "orange_book": {
     "dataset": "Orange Book Data Files",
@@ -20,12 +20,12 @@
     "orange_book_products": 49166,
     "orange_book_dated_products": 43293,
     "orange_book_pre_1982_products": 5873,
-    "drugsfda_nda_anda_products": 51279,
+    "drugsfda_nda_anda_products": 51280,
     "identity_overlap_products": 49164,
     "matched_application_type_products": 49164,
     "application_type_mismatch_products": 0,
     "orange_book_only_products": 2,
-    "drugsfda_only_products": 2115
+    "drugsfda_only_products": 2116
   },
   "application_type_mismatches": [],
   "orange_book_only": [
@@ -13066,6 +13066,13 @@
       "product_number": "002",
       "drug_name": "UBROGEPANT",
       "active_ingredient": "UBROGEPANT"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "218679",
+      "product_number": "001",
+      "drug_name": "KINDOSYS",
+      "active_ingredient": "SODIUM DICHLOROACETATE"
     },
     {
       "application_type": "NDA",

@@ -8,21 +8,32 @@
     "product_number"
   ],
   "previous_revision": {
-    "source_sha256": "8af414498fb3b6c9021aaf839c36d6c7f993d133198bd65e35577529cb655546",
-    "retrieved_at": "2026-12-16T10:12:33Z"
-  },
-  "current_revision": {
     "source_sha256": "cdc915113b731321968ac064e3fef7e50423619ea8144edca200a00cdac85267",
     "retrieved_at": "2026-12-17T03:15:52Z"
   },
+  "current_revision": {
+    "source_sha256": "1efb16cc214d5b0093f2e2ce1d55094523cb78fcd64e270d637489aed87a5db7",
+    "retrieved_at": "2026-12-19T02:13:05Z"
+  },
   "counts": {
     "previous_products": 51279,
-    "current_products": 51279,
-    "added_products": 0,
+    "current_products": 51280,
+    "added_products": 1,
     "removed_products": 0,
     "changed_products": 0
   },
-  "added": [],
+  "added": [
+    {
+      "application_type": "NDA",
+      "application_number": "218679",
+      "product_number": "001",
+      "drug_name": "KINDOSYS",
+      "active_ingredient": "SODIUM DICHLOROACETATE",
+      "dosage_form": "SOLUTION",
+      "strength": "50MG/1ML",
+      "marketing_status": "Prescription"
+    }
+  ],
   "removed": [],
   "changed": [],
   "interpretation": "A changed record reports only fields that differ between official snapshots and includes exact-application submission identities from the current official Drugs@FDA revision; neither the linked history nor the submission context establishes the regulatory cause of the snapshot change."

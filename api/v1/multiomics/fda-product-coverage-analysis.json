@@ -6,14 +6,14 @@
     "application_number",
     "product_number"
   ],
-  "drugsfda_source_sha256": "cdc915113b731321968ac064e3fef7e50423619ea8144edca200a00cdac85267",
+  "drugsfda_source_sha256": "1efb16cc214d5b0093f2e2ce1d55094523cb78fcd64e270d637489aed87a5db7",
   "orange_book_source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
-  "drugsfda_only_products": 2115,
+  "drugsfda_only_products": 2116,
   "marketing_status_counts": {
     "Discontinued": 223,
     "None (Tentative Approval)": 1370,
     "Over-the-counter": 12,
-    "Prescription": 510
+    "Prescription": 511
   },
   "products": [
     {
@@ -14895,6 +14895,14 @@
       "drug_name": "UBROGEPANT",
       "active_ingredient": "UBROGEPANT",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "218679",
+      "product_number": "001",
+      "drug_name": "KINDOSYS",
+      "active_ingredient": "SODIUM DICHLOROACETATE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "NDA",
