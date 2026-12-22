@@ -6,14 +6,14 @@
     "application_number",
     "product_number"
   ],
-  "drugsfda_source_sha256": "1efb16cc214d5b0093f2e2ce1d55094523cb78fcd64e270d637489aed87a5db7",
+  "drugsfda_source_sha256": "74650efed70c2a7a99d2cd0e7fb8f5e0efa0cd66dc4d49a077ec56751850da28",
   "orange_book_source_sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
-  "drugsfda_only_products": 2116,
+  "drugsfda_only_products": 2156,
   "marketing_status_counts": {
-    "Discontinued": 223,
-    "None (Tentative Approval)": 1370,
-    "Over-the-counter": 12,
-    "Prescription": 511
+    "Discontinued": 225,
+    "None (Tentative Approval)": 1367,
+    "Over-the-counter": 13,
+    "Prescription": 551
   },
   "products": [
     {
@@ -263,6 +263,46 @@
       "drug_name": "ESTRADIOL",
       "active_ingredient": "ESTRADIOL",
       "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "020201",
+      "product_number": "007",
+      "drug_name": "DOBUTAMINE HYDROCHLORIDE IN DEXTROSE 5% IN PLASTIC CONTAINER",
+      "active_ingredient": "DOBUTAMINE HYDROCHLORIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "020201",
+      "product_number": "008",
+      "drug_name": "DOBUTAMINE HYDROCHLORIDE IN DEXTROSE 5% IN PLASTIC CONTAINER",
+      "active_ingredient": "DOBUTAMINE HYDROCHLORIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "020255",
+      "product_number": "006",
+      "drug_name": "DOBUTAMINE HYDROCHLORIDE IN DEXTROSE 5% IN PLASTIC CONTAINER",
+      "active_ingredient": "DOBUTAMINE HYDROCHLORIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "020269",
+      "product_number": "004",
+      "drug_name": "DOBUTAMINE HYDROCHLORIDE IN DEXTROSE 5%",
+      "active_ingredient": "DOBUTAMINE HYDROCHLORIDE",
+      "marketing_status": "Discontinued"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "020269",
+      "product_number": "005",
+      "drug_name": "DOBUTAMINE HYDROCHLORIDE IN DEXTROSE 5%",
+      "active_ingredient": "DOBUTAMINE HYDROCHLORIDE",
+      "marketing_status": "Discontinued"
     },
     {
       "application_type": "NDA",
@@ -11106,6 +11146,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "210887",
+      "product_number": "001",
+      "drug_name": "CLOBAZAM",
+      "active_ingredient": "CLOBAZAM",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "210911",
       "product_number": "002",
       "drug_name": "CARBIDOPA; LEODOPA",
@@ -11242,6 +11290,38 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "211066",
+      "product_number": "001",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211066",
+      "product_number": "002",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211066",
+      "product_number": "003",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211066",
+      "product_number": "004",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "211073",
       "product_number": "001",
       "drug_name": "SITAGLIPTIN PHOSPHATE",
@@ -11268,9 +11348,33 @@
       "application_type": "ANDA",
       "application_number": "211085",
       "product_number": "001",
-      "drug_name": "VORTIOXETINE",
-      "active_ingredient": "VORTIOXETINE",
-      "marketing_status": "None (Tentative Approval)"
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211085",
+      "product_number": "002",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211085",
+      "product_number": "003",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211085",
+      "product_number": "004",
+      "drug_name": "VORTIOXETINE HYDROBROMIDE",
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -11319,6 +11423,46 @@
       "drug_name": "VORTIOXETINE HYDROBROMIDE",
       "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211127",
+      "product_number": "001",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211127",
+      "product_number": "002",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211127",
+      "product_number": "003",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211127",
+      "product_number": "004",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "211127",
+      "product_number": "005",
+      "drug_name": "RIOCIGUAT",
+      "active_ingredient": "RIOCIGUAT",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -11381,24 +11525,24 @@
       "application_number": "211165",
       "product_number": "001",
       "drug_name": "VORTIOXETINE HYDROBROMIDE",
-      "active_ingredient": "VORTIOXETINE",
-      "marketing_status": "None (Tentative Approval)"
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
       "application_number": "211165",
       "product_number": "002",
       "drug_name": "VORTIOXETINE HYDROBROMIDE",
-      "active_ingredient": "VORTIOXETINE",
-      "marketing_status": "None (Tentative Approval)"
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
       "application_number": "211165",
       "product_number": "003",
       "drug_name": "VORTIOXETINE HYDROBROMIDE",
-      "active_ingredient": "VORTIOXETINE",
-      "marketing_status": "None (Tentative Approval)"
+      "active_ingredient": "VORTIOXETINE HYDROBROMIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -12231,6 +12375,14 @@
       "drug_name": "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
       "active_ingredient": "SITAGLIPTIN, METFORMIN HYDROCHLORIDE",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "212943",
+      "product_number": "002",
+      "drug_name": "TOFACITINIB CITRATE",
+      "active_ingredient": "TOFACITINIB CITRATE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -13138,6 +13290,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "214724",
+      "product_number": "001",
+      "drug_name": "PACLITAXEL",
+      "active_ingredient": "PACLITAXEL",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "214731",
       "product_number": "001",
       "drug_name": "MEMANTINE HYDROCHLORIDE",
@@ -13561,6 +13721,14 @@
       "marketing_status": "None (Tentative Approval)"
     },
     {
+      "application_type": "ANDA",
+      "application_number": "215539",
+      "product_number": "001",
+      "drug_name": "DAPSONE",
+      "active_ingredient": "DAPSONE",
+      "marketing_status": "Prescription"
+    },
+    {
       "application_type": "NDA",
       "application_number": "215668",
       "product_number": "001",
@@ -13639,6 +13807,14 @@
       "drug_name": "MIDOSTAURIN",
       "active_ingredient": "MIDOSTAURIN",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "215844",
+      "product_number": "001",
+      "drug_name": "TERIPARATIDE",
+      "active_ingredient": "TERIPARATIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -14410,6 +14586,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "217559",
+      "product_number": "002",
+      "drug_name": "THIOTEPA",
+      "active_ingredient": "THIOTEPA",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "217642",
       "product_number": "002",
       "drug_name": "ELAGOLIX",
@@ -14471,6 +14655,14 @@
       "drug_name": "OLAPARIB",
       "active_ingredient": "OLAPARIB",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "217944",
+      "product_number": "001",
+      "drug_name": "PROGESTERONE",
+      "active_ingredient": "PROGESTERONE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -14722,6 +14914,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "218503",
+      "product_number": "001",
+      "drug_name": "ESOMEPRAZOLE MAGNESIUM",
+      "active_ingredient": "ESOMEPRAZOLE MAGNESIUM",
+      "marketing_status": "Over-the-counter"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "218519",
       "product_number": "002",
       "drug_name": "APIXABAN",
@@ -14890,6 +15090,22 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "218658",
+      "product_number": "001",
+      "drug_name": "AZILSARTAN MEDOXOMIL",
+      "active_ingredient": "AZILSARTAN KAMEDOXOMIL",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218658",
+      "product_number": "002",
+      "drug_name": "AZILSARTAN MEDOXOMIL",
+      "active_ingredient": "AZILSARTAN KAMEDOXOMIL",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "218662",
       "product_number": "002",
       "drug_name": "UBROGEPANT",
@@ -15055,6 +15271,14 @@
       "drug_name": "RILPIVIRINE",
       "active_ingredient": "RILPIVIRINE",
       "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "218955",
+      "product_number": "001",
+      "drug_name": "GLUCAGON",
+      "active_ingredient": "GLUCAGON HYDROCHLORIDE",
+      "marketing_status": "Prescription"
     },
     {
       "application_type": "ANDA",
@@ -15470,6 +15694,14 @@
       "product_number": "001",
       "drug_name": "CARBON DIOXIDE, USP",
       "active_ingredient": "CARBON DIOXIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "219311",
+      "product_number": "001",
+      "drug_name": "LACTULOSE",
+      "active_ingredient": "LACTULOSE",
       "marketing_status": "Prescription"
     },
     {
@@ -15949,7 +16181,7 @@
       "application_number": "219758",
       "product_number": "001",
       "drug_name": "VELEXBRU",
-      "active_ingredient": "TIRABRUTINIB",
+      "active_ingredient": "TIRABRUTINIB HYDROCHLORIDE",
       "marketing_status": "Prescription"
     },
     {
@@ -16029,7 +16261,7 @@
       "application_number": "219846",
       "product_number": "001",
       "drug_name": "AUKONTALS",
-      "active_ingredient": "EDAVARONE",
+      "active_ingredient": "EDARAVONE",
       "marketing_status": "Prescription"
     },
     {
@@ -16698,6 +16930,46 @@
     },
     {
       "application_type": "NDA",
+      "application_number": "220573",
+      "product_number": "001",
+      "drug_name": "GLEMWAY",
+      "active_ingredient": "SEMAGLUTIDE, CAGRILINTIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220573",
+      "product_number": "002",
+      "drug_name": "GLEMWAY",
+      "active_ingredient": "SEMAGLUTIDE, CAGRILINTIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220573",
+      "product_number": "003",
+      "drug_name": "GLEMWAY",
+      "active_ingredient": "SEMAGLUTIDE, CAGRILINTIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220573",
+      "product_number": "004",
+      "drug_name": "GLEMWAY",
+      "active_ingredient": "SEMAGLUTIDE, CAGRILINTIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "220573",
+      "product_number": "005",
+      "drug_name": "GLEMWAY",
+      "active_ingredient": "SEMAGLUTIDE, CAGRILINTIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
       "application_number": "220583",
       "product_number": "002",
       "drug_name": "ISOVUE READI",
@@ -16841,6 +17113,22 @@
       "marketing_status": "None (Tentative Approval)"
     },
     {
+      "application_type": "ANDA",
+      "application_number": "220907",
+      "product_number": "001",
+      "drug_name": "DOLUTEGRAVIR AND RILPIVIRINE",
+      "active_ingredient": "DOLUTEGRAVIR, RILPIVIRINE",
+      "marketing_status": "None (Tentative Approval)"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "220918",
+      "product_number": "001",
+      "drug_name": "DIFELIKEFALIN ACETATE",
+      "active_ingredient": "DIFELIKEFALIN ACETATE",
+      "marketing_status": "Prescription"
+    },
+    {
       "application_type": "NDA",
       "application_number": "221021",
       "product_number": "001",
@@ -16874,6 +17162,14 @@
     },
     {
       "application_type": "ANDA",
+      "application_number": "221170",
+      "product_number": "001",
+      "drug_name": "OFLOXACIN",
+      "active_ingredient": "OFLOXACIN",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
       "application_number": "221197",
       "product_number": "002",
       "drug_name": "DAPAGLIFLOZIN",
@@ -16881,11 +17177,35 @@
       "marketing_status": "None (Tentative Approval)"
     },
     {
+      "application_type": "ANDA",
+      "application_number": "221242",
+      "product_number": "001",
+      "drug_name": "HEPARIN SODIUM",
+      "active_ingredient": "HEPARIN SODIUM",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "ANDA",
+      "application_number": "221242",
+      "product_number": "002",
+      "drug_name": "HEPARIN SODIUM",
+      "active_ingredient": "HEPARIN SODIUM",
+      "marketing_status": "Prescription"
+    },
+    {
       "application_type": "NDA",
       "application_number": "221259",
       "product_number": "001",
       "drug_name": "ARAYHU",
-      "active_ingredient": "ATOMOXETINE",
+      "active_ingredient": "ATOMOXETINE HYDROCHLORIDE",
+      "marketing_status": "Prescription"
+    },
+    {
+      "application_type": "NDA",
+      "application_number": "221259",
+      "product_number": "002",
+      "drug_name": "ARAYHU",
+      "active_ingredient": "ATOMOXETINE HYDROCHLORIDE",
       "marketing_status": "Prescription"
     },
     {
@@ -16901,7 +17221,7 @@
       "application_number": "221325",
       "product_number": "001",
       "drug_name": "WILSERDLY",
-      "active_ingredient": "GIREDESTRANT",
+      "active_ingredient": "GIREDESTRANT TARTRATE",
       "marketing_status": "Prescription"
     },
     {
