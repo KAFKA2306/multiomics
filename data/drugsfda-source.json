@@ -4,10 +4,10 @@
   "dataset": "Drugs@FDA Data Files",
   "source_page_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
   "source_download_url": "https://www.fda.gov/media/89850/download?attachment=",
-  "retrieved_at": "2026-12-22T03:56:29Z",
-  "source_sha256": "74650efed70c2a7a99d2cd0e7fb8f5e0efa0cd66dc4d49a077ec56751850da28",
-  "raw_path": "data/raw/fda/drugsatfda/74650efed70c2a7a99d2cd0e7fb8f5e0efa0cd66dc4d49a077ec56751850da28.zip",
-  "archive_size_bytes": 6135800,
+  "retrieved_at": "2026-12-23T03:20:03Z",
+  "source_sha256": "f96ca64661edb19972a4f521977d36abd20a652e1169dbcc45ee37b4019c1b53",
+  "raw_path": "data/raw/fda/drugsatfda/f96ca64661edb19972a4f521977d36abd20a652e1169dbcc45ee37b4019c1b53.zip",
+  "archive_size_bytes": 6015360,
   "table_count": 12,
   "tables": [
     {
@@ -34,9 +34,9 @@
         "ApplicationDocsURL",
         "ApplicationDocsDate"
       ],
-      "row_count": 81887,
-      "sha256": "c511cba6355c03f9e98d542fd1c81f71e92fb99548bfe4c58a71a32dcc69bea6",
-      "size_bytes": 11221596
+      "row_count": 81916,
+      "sha256": "fe7c34a0bc9b54d1bc162380e743b25adbd657d8dc79320d55aade34a440b763",
+      "size_bytes": 11225729
     },
     {
       "file_name": "Applications.txt",
@@ -69,9 +69,9 @@
         "SubmissionNo",
         "ActionTypes_LookupID"
       ],
-      "row_count": 210932,
-      "sha256": "98b4b36e0d8a7aa8e5e3725acb5a2b22cd0b321d8ca05462b7d402e0be5f751b",
-      "size_bytes": 6974510
+      "row_count": 210968,
+      "sha256": "a01deb0fae18b9659904da41e0eda4f77641b4bac988936572526171809a5bc4",
+      "size_bytes": 6975760
     },
     {
       "file_name": "MarketingStatus.txt",
@@ -107,8 +107,8 @@
         "ReferenceStandard"
       ],
       "row_count": 52184,
-      "sha256": "6af7013deeb1243f47ca416c203432a4a4d16dc6a9dfad5fd1aa01e36610ae60",
-      "size_bytes": 4688055
+      "sha256": "d6c1cb905c345a458b71c5b38da1f0e594405419cc769a93c419b6be97af180e",
+      "size_bytes": 4688052
     },
     {
       "file_name": "SubmissionClass_Lookup.txt",
@@ -130,9 +130,9 @@
         "SubmissionPropertyTypeCode",
         "SubmissionPropertyTypeID"
       ],
-      "row_count": 324104,
-      "sha256": "900be5bbf0f41adf99d3b9de79bde94b3e065cff0c8201433c95a4242cc89dde",
-      "size_bytes": 9416536
+      "row_count": 324265,
+      "sha256": "ff66a1f6f4b9f31f20fd8722ddd019c4fad7721dc173bed8f02e59079b5f1c14",
+      "size_bytes": 9421265
     },
     {
       "file_name": "Submissions.txt",
@@ -146,9 +146,9 @@
         "SubmissionsPublicNotes",
         "ReviewPriority"
       ],
-      "row_count": 194901,
-      "sha256": "9ac9ec2ef1a0406622c94df8e4038375830676c76350c658290e648d7e3f100b",
-      "size_bytes": 9406203
+      "row_count": 194923,
+      "sha256": "df738bb9ed7f5f67268ba80c93de61653a2bb28dea66439a2db296a64d5f8ed7",
+      "size_bytes": 9407341
     },
     {
       "file_name": "TE.txt",
